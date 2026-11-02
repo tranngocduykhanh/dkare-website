@@ -11,11 +11,13 @@
   let current = valid.has(location.hash.slice(1)) ? location.hash.slice(1) : 'all';
   const apply = () => {
     const query = normalize(input.value.trim());
+    const terms = query.split(/\s+/).filter(Boolean);
     let total = 0;
     sections.forEach(section => {
       let visible = 0;
       section.querySelectorAll('.library-item').forEach(item => {
-        const show = (current === 'all' || current === section.dataset.category) && normalize(item.dataset.search).includes(query);
+        const searchable = normalize(`${item.dataset.search || ''} ${item.querySelector('.library-status')?.textContent || ''}`);
+        const show = (current === 'all' || current === section.dataset.category) && terms.every(term => searchable.includes(term));
         item.hidden = !show;
         if (show) visible += 1;
       });

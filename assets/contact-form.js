@@ -37,7 +37,7 @@
     } catch (error) {
       responseBox.className = 'error-box'; responseBox.replaceChildren();
       const copy = document.createElement('p');
-      copy.textContent = error.name === 'TimeoutError' ? 'Chưa nhận được xác nhận. Bạn có thể gửi lại; hệ thống REVOX sẽ kiểm tra tránh ghi trùng.' : 'Không thể gửi yêu cầu: ' + (error.message || 'Vui lòng thử lại hoặc gọi 079 539 7519.');
+      copy.textContent = error.name === 'TimeoutError' ? (base ? 'Chưa nhận được xác nhận. Bạn có thể gửi lại cùng thông tin hoặc gọi REVOX.' : 'Chưa nhận được xác nhận. Vui lòng liên hệ REVOX để kiểm tra trước khi gửi lại.') : 'Không thể gửi yêu cầu: ' + (error.message || 'Vui lòng thử lại hoặc gọi 079 539 7519.');
       responseBox.append(copy);
     } finally {
       responseBox.classList.remove('hidden'); label.classList.remove('hidden'); spinner.classList.add('hidden'); button.disabled = false;

@@ -618,7 +618,7 @@ Chưa có bảng màu được xác nhận. Với chất làm sạch, dung môi,
 
 ### Hình ảnh và trang sản phẩm
 
-- [Trang chi tiết](https://tranngocduykhanh.github.io/dkare-website/san-pham/son-nhua/dn-1.html)
+- [Trang chi tiết](https://tranngocduykhanh.github.io/dkare-website/san-pham/son-nhua/vpl.html)
 - [Bao bì minh họa — Sơn REVOX cho nhựa](https://tranngocduykhanh.github.io/dkare-website/images/products/revox-packaging/revox-dn-1-revox-vwordmark.png)
 - [Công dụng — Sơn REVOX cho nhựa](https://tranngocduykhanh.github.io/dkare-website/images/products/revox-packaging/revox-dn-1-02-cong-dung.svg)
 - [Bề mặt phù hợp — Sơn REVOX cho nhựa](https://tranngocduykhanh.github.io/dkare-website/images/products/revox-packaging/revox-dn-1-03-be-mat.svg)

@@ -1,135 +1,147 @@
 [
   {
     "code": "VPL 201",
-    "name": "Đen tuyền",
+    "name": "Màu đen",
     "ral_name": "Jet black",
     "group": "12 màu cơ bản",
     "page": 6,
     "preview": "#151515",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 9005"
+    "ral_reference": "RAL 9005",
+    "name_en": "Black"
   },
   {
     "code": "VPL 101",
-    "name": "Trắng thuần",
+    "name": "Màu trắng",
     "ral_name": "Pure white",
     "group": "12 màu cơ bản",
     "page": 6,
-    "preview": "#f5f3e9",
+    "preview": "#fafafa",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 9010"
+    "ral_reference": "RAL 9010",
+    "name_en": "White"
   },
   {
     "code": "VPL 301",
-    "name": "Đỏ tươi",
+    "name": "Màu đỏ",
     "ral_name": "Traffic red",
     "group": "12 màu cơ bản",
     "page": 3,
     "preview": "#c82627",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 3020"
+    "ral_reference": "RAL 3020",
+    "name_en": "Red"
   },
   {
     "code": "VPL 401",
-    "name": "Vàng tín hiệu",
+    "name": "Màu vàng",
     "ral_name": "Signal yellow",
     "group": "12 màu cơ bản",
     "page": 2,
     "preview": "#e8b820",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1003"
+    "ral_reference": "RAL 1003",
+    "name_en": "Yellow"
   },
   {
     "code": "VPL 502",
-    "name": "Xanh dương đậm",
+    "name": "Màu xanh dương",
     "ral_name": "Ultramarine blue",
     "group": "12 màu cơ bản",
     "page": 3,
     "preview": "#29377d",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 5002"
+    "ral_reference": "RAL 5002",
+    "name_en": "Blue"
   },
   {
     "code": "VPL 601",
-    "name": "Xanh lục bảo",
+    "name": "Màu lục",
     "ral_name": "Emerald green",
     "group": "12 màu cơ bản",
     "page": 4,
     "preview": "#28754a",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 6001"
+    "ral_reference": "RAL 6001",
+    "name_en": "Green"
   },
   {
     "code": "VPL 701",
-    "name": "Tím xanh",
+    "name": "Màu tím",
     "ral_name": "Blue lilac",
     "group": "12 màu cơ bản",
     "page": 3,
     "preview": "#80639a",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 4005"
+    "ral_reference": "RAL 4005",
+    "name_en": "Purple"
   },
   {
     "code": "VPL 801",
-    "name": "Nâu cơ bản",
+    "name": "Màu nâu",
     "ral_name": "Signal brown",
     "group": "12 màu cơ bản",
     "page": 5,
     "preview": "#805143",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8002"
+    "ral_reference": "RAL 8002",
+    "name_en": "Brown"
   },
   {
     "code": "VPL 503",
-    "name": "Xanh da trời",
+    "name": "Màu xanh da trời",
     "ral_name": "Sky blue",
     "group": "12 màu cơ bản",
     "page": 3,
     "preview": "#338bb7",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 5015"
+    "ral_reference": "RAL 5015",
+    "name_en": "Sky blue"
   },
   {
     "code": "VPL 702",
-    "name": "Đỏ tím",
+    "name": "Màu đỏ đô",
     "ral_name": "Red violet",
     "group": "12 màu cơ bản",
     "page": 3,
     "preview": "#8a4053",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 4002"
+    "ral_reference": "RAL 4002",
+    "name_en": "Burgundy"
   },
   {
     "code": "VPL 102",
-    "name": "Bạc nhôm",
+    "name": "Màu bạc",
     "ral_name": "White aluminium",
     "group": "12 màu cơ bản",
     "page": 6,
     "preview": "#b7b9ba",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Bạc nhôm: hiệu ứng kim loại chỉ minh họa; cần duyệt mẫu thật.",
-    "ral_reference": "RAL 9006"
+    "ral_reference": "RAL 9006",
+    "name_en": "Silver"
   },
   {
     "code": "VPL 402",
-    "name": "Vàng đất",
+    "name": "Màu vàng đất",
     "ral_name": "Ochre yellow",
     "group": "12 màu cơ bản",
     "page": 2,
     "preview": "#b28b49",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1024"
+    "ral_reference": "RAL 1024",
+    "name_en": "Ochre"
   },
   {
     "code": "VPL 403",
@@ -140,7 +152,8 @@
     "preview": "#ed5b25",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 2004"
+    "ral_reference": "RAL 2004",
+    "name_en": "Pure orange"
   },
   {
     "code": "VPL 404",
@@ -151,7 +164,8 @@
     "preview": "#f3ad23",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1028"
+    "ral_reference": "RAL 1028",
+    "name_en": "Melon yellow"
   },
   {
     "code": "VPL 602",
@@ -162,7 +176,8 @@
     "preview": "#6eab38",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 6018"
+    "ral_reference": "RAL 6018",
+    "name_en": "Yellow green"
   },
   {
     "code": "VPL 504",
@@ -173,7 +188,8 @@
     "preview": "#3b9998",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 5018"
+    "ral_reference": "RAL 5018",
+    "name_en": "Turquoise blue"
   },
   {
     "code": "VPL 703",
@@ -184,7 +200,8 @@
     "preview": "#c83f7b",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 4010"
+    "ral_reference": "RAL 4010",
+    "name_en": "Telemagenta"
   },
   {
     "code": "VPL 704",
@@ -195,7 +212,8 @@
     "preview": "#963879",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 4006"
+    "ral_reference": "RAL 4006",
+    "name_en": "Traffic purple"
   },
   {
     "code": "VPL 103",
@@ -206,7 +224,8 @@
     "preview": "#e8e4d7",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1013"
+    "ral_reference": "RAL 1013",
+    "name_en": "Oyster white"
   },
   {
     "code": "VPL 104",
@@ -217,7 +236,8 @@
     "preview": "#ddc9a3",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1014"
+    "ral_reference": "RAL 1014",
+    "name_en": "Ivory"
   },
   {
     "code": "VPL 105",
@@ -228,7 +248,8 @@
     "preview": "#cfb58c",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1001"
+    "ral_reference": "RAL 1001",
+    "name_en": "Beige"
   },
   {
     "code": "VPL 106",
@@ -239,7 +260,8 @@
     "preview": "#a69a85",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1019"
+    "ral_reference": "RAL 1019",
+    "name_en": "Grey beige"
   },
   {
     "code": "VPL 107",
@@ -250,7 +272,8 @@
     "preview": "#c8c1a0",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1000"
+    "ral_reference": "RAL 1000",
+    "name_en": "Green beige"
   },
   {
     "code": "VPL 108",
@@ -261,7 +284,8 @@
     "preview": "#ad895e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1011"
+    "ral_reference": "RAL 1011",
+    "name_en": "Brown beige"
   },
   {
     "code": "VPL 405",
@@ -272,7 +296,8 @@
     "preview": "#e4b883",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 1034"
+    "ral_reference": "RAL 1034",
+    "name_en": "Pastel yellow"
   },
   {
     "code": "VPL 204",
@@ -283,7 +308,8 @@
     "preview": "#d1d4ce",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7035"
+    "ral_reference": "RAL 7035",
+    "name_en": "Light grey"
   },
   {
     "code": "VPL 205",
@@ -294,7 +320,8 @@
     "preview": "#cac6b9",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7044"
+    "ral_reference": "RAL 7044",
+    "name_en": "Silk grey"
   },
   {
     "code": "VPL 206",
@@ -305,7 +332,8 @@
     "preview": "#959487",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7030"
+    "ral_reference": "RAL 7030",
+    "name_en": "Stone grey"
   },
   {
     "code": "VPL 207",
@@ -316,7 +344,8 @@
     "preview": "#7b7566",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7006"
+    "ral_reference": "RAL 7006",
+    "name_en": "Beige grey"
   },
   {
     "code": "VPL 208",
@@ -327,7 +356,8 @@
     "preview": "#45494e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7024"
+    "ral_reference": "RAL 7024",
+    "name_en": "Graphite grey"
   },
   {
     "code": "VPL 209",
@@ -338,7 +368,8 @@
     "preview": "#353b3f",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 7016"
+    "ral_reference": "RAL 7016",
+    "name_en": "Anthracite grey"
   },
   {
     "code": "VPL 202",
@@ -349,7 +380,8 @@
     "preview": "#27292b",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 9011"
+    "ral_reference": "RAL 9011",
+    "name_en": "Graphite black"
   },
   {
     "code": "VPL 203",
@@ -360,7 +392,8 @@
     "preview": "#232735",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 5004"
+    "ral_reference": "RAL 5004",
+    "name_en": "Black blue"
   },
   {
     "code": "VPL 802",
@@ -371,7 +404,8 @@
     "preview": "#49332e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8017"
+    "ral_reference": "RAL 8017",
+    "name_en": "Chocolate brown"
   },
   {
     "code": "VPL 803",
@@ -382,7 +416,8 @@
     "preview": "#514236",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8014"
+    "ral_reference": "RAL 8014",
+    "name_en": "Sepia brown"
   },
   {
     "code": "VPL 804",
@@ -393,7 +428,8 @@
     "preview": "#785038",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8007"
+    "ral_reference": "RAL 8007",
+    "name_en": "Fawn brown"
   },
   {
     "code": "VPL 805",
@@ -404,7 +440,8 @@
     "preview": "#795a32",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8008"
+    "ral_reference": "RAL 8008",
+    "name_en": "Olive brown"
   },
   {
     "code": "VPL 806",
@@ -415,7 +452,8 @@
     "preview": "#82634f",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8024"
+    "ral_reference": "RAL 8024",
+    "name_en": "Beige brown"
   },
   {
     "code": "VPL 807",
@@ -426,7 +464,8 @@
     "preview": "#95745f",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8025"
+    "ral_reference": "RAL 8025",
+    "name_en": "Pale brown"
   },
   {
     "code": "VPL 808",
@@ -437,7 +476,8 @@
     "preview": "#9b693e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8003"
+    "ral_reference": "RAL 8003",
+    "name_en": "Clay brown"
   },
   {
     "code": "VPL 809",
@@ -448,7 +488,8 @@
     "preview": "#95513e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8004"
+    "ral_reference": "RAL 8004",
+    "name_en": "Copper brown"
   },
   {
     "code": "VPL 810",
@@ -459,7 +500,8 @@
     "preview": "#b16a3d",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 8023"
+    "ral_reference": "RAL 8023",
+    "name_en": "Orange brown"
   },
   {
     "code": "VPL 302",
@@ -470,7 +512,8 @@
     "preview": "#8e1d2e",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 3003"
+    "ral_reference": "RAL 3003",
+    "name_en": "Ruby red"
   },
   {
     "code": "VPL 303",
@@ -481,7 +524,8 @@
     "preview": "#651e2a",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 3004"
+    "ral_reference": "RAL 3004",
+    "name_en": "Purple red"
   },
   {
     "code": "VPL 304",
@@ -492,7 +536,8 @@
     "preview": "#59242c",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 3005"
+    "ral_reference": "RAL 3005",
+    "name_en": "Wine red"
   },
   {
     "code": "VPL 305",
@@ -503,7 +548,8 @@
     "preview": "#7d302d",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 3011"
+    "ral_reference": "RAL 3011",
+    "name_en": "Brown red"
   },
   {
     "code": "VPL 603",
@@ -514,17 +560,19 @@
     "preview": "#244c3b",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 6005"
+    "ral_reference": "RAL 6005",
+    "name_en": "Moss green"
   },
   {
     "code": "VPL 505",
-    "name": "Xanh đại dương",
+    "name": "Xanh dương",
     "ral_name": "Ocean blue",
     "group": "30 màu phổ biến",
     "page": 4,
     "preview": "#1c4b57",
     "preview_kind": "authored_illustration_not_official_RAL",
     "finish_note": "Ô màu tự dựng để tham khảo, không phải giá trị số RAL chuẩn.",
-    "ral_reference": "RAL 5020"
+    "ral_reference": "RAL 5020",
+    "name_en": "Blue"
   }
 ]

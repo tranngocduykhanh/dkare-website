@@ -22,7 +22,7 @@ Tổng hợp từ dữ liệu website: 37 dòng sản phẩm, gồm 31 dòng đa
 - Ghi chú: Không mặc định dùng cho sơn da gốc nước.
 - Hệ sơn: gốc dầu.
 - Giá đã cung cấp: 1 L — 890.000 đ; 4 L — 3.450.000 đ.
-- Trang sản phẩm: [Xem chi tiết](https://tranngocduykhanh.github.io/dkare-website/san-pham/son-nhua/dn-1.html)
+- Trang sản phẩm: [Xem chi tiết](https://tranngocduykhanh.github.io/dkare-website/san-pham/son-nhua/vpl.html)
 
 ### Sơn da REVOX DL-1
 

@@ -26,7 +26,7 @@
     },
     {
       "id": "revox-vpl-thiet-ke-bao-bi-360-va-chu-thich",
-      "title": "Lon tròn VPL 4 L · Hồ sơ thiết kế 360°",
+      "title": "Mẫu cũ · Lon tròn VPL 4 L · Hồ sơ thiết kế 360°",
       "category": "bao-bi",
       "description": "Phối cảnh và 24 chú thích cho thân lon, nắp, đáy, thông tin sản phẩm và các nội dung cần chốt.",
       "status": "Bản duyệt · Chưa phát hành in",
@@ -122,7 +122,7 @@
     },
     {
       "id": "phoi-canh-4-mat",
-      "title": "Lon tròn VPL 4 L · Bốn góc nhìn",
+      "title": "Mẫu cũ · Lon tròn VPL 4 L · Bốn góc nhìn",
       "category": "bao-bi",
       "description": "Mặt trước, phải, sau và trái. Nền đen, đường cong bạc và điểm nhấn đỏ.",
       "status": "Bản duyệt · Chưa phát hành in",
@@ -951,11 +951,11 @@
       "description": "Bộ 5 hình: bao bì, công dụng, bề mặt, cách dùng và lưu ý.",
       "status": "Ảnh sản phẩm và thông tin minh họa",
       "type": "ALBUM",
-      "url": "san-pham/son-nhua/dn-1.html",
-      "preview": "images/products/revox-packaging/revox-vpl-4l.png",
+      "url": "san-pham/son-nhua/vpl.html",
+      "preview": "images/products/revox-packaging/revox-vpl-4kg.png",
       "media": [
         {
-          "url": "images/products/revox-packaging/revox-vpl-4l.png",
+          "url": "images/products/revox-packaging/revox-vpl-4kg.png",
           "title": "Bao bì minh họa — Sơn REVOX cho nhựa"
         },
         {

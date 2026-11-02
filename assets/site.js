@@ -135,6 +135,7 @@
   }
 
   function ready() {
+    const quoteStyle=document.createElement('link');quoteStyle.rel='stylesheet';quoteStyle.href=href('assets/quote.css?v=20261102-cart');document.head.append(quoteStyle);
     if (![...document.querySelectorAll('link[rel="stylesheet"]')].some(link => link.href.includes('family=Manrope'))) {
       const font = document.createElement('link');
       font.rel = 'stylesheet';
@@ -155,6 +156,7 @@
       document.addEventListener('click', event => {if(!group.contains(event.target)) open(false);});
     });
     setupMenu();
+    const quoteScript=document.createElement('script');quoteScript.src=href('assets/quote.js?v=20261102-cart');document.body.append(quoteScript);
     setupProductSearch();
     setupForms();
     addFooterLinks();

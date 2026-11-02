@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://tranngocduykhanh.github.io/dkare-website/bao-gia.html">
+  <meta name="description" content="Chọn sản phẩm và gửi yêu cầu báo giá tới REVOX.">
+  <title>Yêu cầu báo giá | REVOX</title>
+  <link rel="icon" href="images/logo/revox/symbol.svg">
+  <link rel="stylesheet" href="assets/site.css?v=20261028-quote">
+  <link rel="stylesheet" href="assets/header-type.css?v=revox-20261022">
+  <link rel="stylesheet" href="assets/shared-footer.css?v=revox-20261022">
+  <link rel="stylesheet" href="assets/navigation-groups.css?v=20260928-2">
+  <link rel="stylesheet" href="assets/quote.css?v=20261102-cart">
+  <script defer src="assets/api-config.js?v=20261028-1"></script>
+  <script defer src="assets/site.js?v=revox-20261102-cart"></script>
+</head>
+<body>
+<header></header>
+<main class="quote-page" id="quote-page">
+  <nav class="quote-breadcrumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a><span>/</span><a href="san-pham.html">Sản phẩm</a><span>/</span><span>Yêu cầu báo giá</span></nav>
+  <div class="quote-intro"><div><h1>Danh sách báo giá</h1><p>Chọn sản phẩm cần tìm hiểu. REVOX sẽ xác nhận màu, quy cách và giá theo nhu cầu của bạn.</p></div><a class="quote-continue" href="san-pham.html">Tiếp tục chọn sản phẩm <span aria-hidden="true">→</span></a></div>
+  <div class="quote-layout">
+    <section aria-labelledby="quote-list-title" class="quote-list-section">
+      <div class="quote-section-heading"><h2 id="quote-list-title">Sản phẩm đã chọn <span id="quote-total">0</span></h2><button type="button" id="quote-clear" class="quote-text-button" hidden>Xóa danh sách</button></div>
+      <p class="quote-help">Bạn có thể chọn màu, quy cách và số lượng. Nếu chưa chắc, để trống để REVOX tư vấn.</p>
+      <div id="quote-items" aria-live="polite"></div>
+      <div id="quote-empty" class="quote-empty"><h3>Chưa có sản phẩm nào</h3><p>Chọn sản phẩm trong danh mục, hoặc mô tả nhu cầu ở phần thông tin bên cạnh.</p><a href="san-pham.html">Xem sản phẩm</a></div>
+      <p class="quote-color-note">Màu hiển thị chỉ mang tính tham khảo. Giá, tình trạng hàng và vận chuyển sẽ được xác nhận khi tư vấn.</p>
+    </section>
+    <section class="quote-request" aria-labelledby="quote-form-title">
+      <h2 id="quote-form-title">Thông tin liên hệ</h2>
+      <p id="quote-form-intro">Để lại thông tin để REVOX trao đổi về danh sách hoặc tư vấn lựa chọn phù hợp.</p>
+      <div id="quote-share" hidden>
+        <p>Sao chép danh sách rồi gửi qua kênh bạn đang trao đổi với REVOX để nhận báo giá.</p>
+        <label for="quote-copy-text">Nội dung gửi REVOX</label>
+        <textarea id="quote-copy-text" rows="9" readonly></textarea>
+        <button type="button" class="quote-submit" id="quote-copy">Sao chép danh sách</button>
+        <p id="quote-copy-status" role="status" aria-live="polite"></p>
+        <a class="quote-continue" href="lien-he.html">Liên hệ REVOX →</a>
+        <p class="quote-send-note">Danh sách được lưu trên trình duyệt này. REVOX chỉ nhận được khi bạn gửi; chưa phải đơn hàng hoặc thanh toán.</p>
+      </div>
+      <form id="quote-form">
+        <label><span>Họ và tên <span aria-hidden="true">*</span></span><input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+        <label><span>Số điện thoại <span aria-hidden="true">*</span></span><input name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="Ví dụ: 090 123 4567"></label>
+        <label>Tỉnh / thành phố <input name="province" autocomplete="address-level1" maxlength="100" placeholder="Để tư vấn vận chuyển"></label>
+        <label>Gara / đơn vị <input name="company" autocomplete="organization" maxlength="160"></label>
+        <label>Email <input name="email" type="email" autocomplete="email" maxlength="254"></label>
+        <label>Nhu cầu cần tư vấn <textarea name="message" rows="3" maxlength="1500" placeholder="Ví dụ: phục hồi nhựa nội thất, cần tư vấn màu và vật tư"></textarea></label>
+        <label class="quote-consent"><input name="privacy_consent" type="checkbox" required> <span>Tôi đồng ý để REVOX liên hệ về yêu cầu này và đã đọc <a href="chinh-sach-bao-mat.html">chính sách bảo mật</a>.</span></label>
+        <label class="quote-honeypot" aria-hidden="true">Không điền<input name="botcheck" tabindex="-1" autocomplete="off"></label>
+        <button type="submit" class="quote-submit" id="quote-submit">Gửi yêu cầu báo giá</button>
+        <p class="quote-send-note">Đây là yêu cầu tư vấn, chưa phải đơn hàng hoặc thanh toán.</p>
+      </form>
+      <div id="quote-feedback" role="status" aria-live="polite"></div>
+      <p class="quote-direct">Cần trao đổi ngay? <a href="tel:0795397519">Gọi 079 539 7519</a></p>
+    </section>
+  </div>
+</main>
+<footer class="dk-sticky-footer" role="contentinfo"><div class="dk-footer-glow" aria-hidden="true"></div><div class="dk-footer-inner"><div class="dk-footer-main"><div class="dk-footer-brand"><a href="index.html" aria-label="REVOX — Trang chủ"><img src="images/logo/revox/wordmark-white.svg" alt="REVOX" width="2172" height="724"></a><p>Sơn và giải pháp hoàn thiện nội thất ô tô cho garage, kỹ thuật viên và chủ xe.</p><div class="dk-footer-social"><a href="https://www.facebook.com/profile.php?id=61592756672301" aria-label="Facebook REVOX" target="_blank" rel="noopener">f</a><a href="https://www.youtube.com/@dkarepaint" aria-label="YouTube REVOX" target="_blank" rel="noopener">▶</a><a href="mailto:dkarepaint@gmail.com" aria-label="Email REVOX">@</a></div></div><div class="dk-footer-group"><h3>Sản phẩm</h3><a href="san-pham.html#tab-nhua">Sơn nhựa</a><a href="san-pham.html#tab-da">Sơn da</a><a href="san-pham.html#tab-ni">Sơn nỉ</a></div><div class="dk-footer-group"><h3>Giải pháp</h3><a href="giai-phap.html#phuc-hoi-da">Phục hồi da nội thất ô tô</a><a href="gia-cong-son.html">Dịch vụ sơn nội thất cho Garage &amp; Đối tác</a><a href="phan-phoi-vat-tu.html">Phân phối vật tư</a><a href="dao-tao.html">Đào tạo 3 tháng</a><a href="doi-mau.html">Đổi màu nội thất</a></div><div class="dk-footer-group"><h3>Chính sách</h3><a href="bao-hanh.html">Bảo hành</a><a href="doi-tra.html">Đổi trả</a><a href="van-chuyen.html">Vận chuyển</a><a href="chinh-sach-bao-mat.html">Bảo mật</a></div><div class="dk-footer-group"><h3>Hỗ trợ</h3><a href="du-an.html">Dự án</a><a href="blog.html">Kiến thức</a><a href="tai-lieu.html">Tài liệu</a><a href="lien-he.html">Liên hệ</a></div></div><div class="dk-footer-bottom"><span>© 2026 REVOX Việt Nam · Đà Nẵng</span><span><a href="tel:0795397519">079 539 7519</a> · <a href="mailto:dkarepaint@gmail.com">dkarepaint@gmail.com</a></span></div></div></footer>
+</body></html>

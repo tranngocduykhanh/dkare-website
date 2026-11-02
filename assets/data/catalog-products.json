@@ -665,12 +665,12 @@
       ]
     },
     {
-      "path": "san-pham/son-nhua/dn-1.html",
+      "path": "san-pham/son-nhua/vpl.html",
       "name": "Sơn nhựa nội thất ô tô REVOX VPL",
-      "image": "images/products/revox-packaging/revox-vpl-4l.png",
+      "image": "images/products/revox-packaging/revox-vpl-4kg.png",
       "id": "revox-dn-1",
       "code": "VPL",
-      "intro": "Sơn gốc dầu dành cho nhựa nội thất ô tô. Quy cách 1 L và 4 L; chọn quy trình theo vật liệu thực tế.",
+      "intro": "Sơn gốc dầu dành cho nhựa nội thất ô tô. Quy cách 1 kg và 4 kg; chọn quy trình theo vật liệu thực tế.",
       "industries": [
         "auto"
       ],
@@ -687,7 +687,7 @@
       "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-vpl-4l.png",
+          "path": "images/products/revox-packaging/revox-vpl-4kg.png",
           "alt": "Thiết kế bao bì REVOX — Sơn REVOX cho nhựa",
           "caption": "Bao bì minh họa — Sơn REVOX cho nhựa",
           "kind": "mockup"
@@ -2389,7 +2389,7 @@
     "plastic": "Nhựa nội thất",
     "leather": "Da trơn",
     "suede": "Da lộn / nubuck",
-    "fabric": "Nỉ / vải nội thất",
+    "fabric": "Nỉ nội thất ô tô",
     "shoe": "Giày vải / lưới",
     "patent": "Da bóng patent",
     "clean": "Vệ sinh / xử lý vết bẩn",

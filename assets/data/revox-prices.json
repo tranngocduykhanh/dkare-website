@@ -1,0 +1,8 @@
+{
+  "status": "temporary",
+  "products": {
+    "revox-dn-1": {"unit_price_vnd_per_kg": 780000, "packages_kg": [1, 4]},
+    "revox-fvn": {"unit_price_vnd_per_kg": 150000, "packages_kg": [15]},
+    "revox-lpp": {"unit_price_vnd_per_kg": 630000, "packages_kg": [4]}
+  }
+}
