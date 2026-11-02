@@ -37,16 +37,52 @@
       "pages": 16
     },
     {
-      "id": "revox-tong-quan-nganh-phuc-hoi-son-noi-that-o-to",
+      "id": "revox-catalogue-son-nhua-va-son-da",
+      "title": "Catalogue sơn nhựa và sơn da REVOX",
+      "category": "tai-lieu",
+      "description": "13 dòng sản phẩm kèm hình ảnh, công dụng và bảng màu VPL 48 màu.",
+      "status": "Tài liệu REVOX",
+      "type": "PDF",
+      "url": "documents/thu-vien/pdf/REVOX-Catalogue-Son-nhua-va-son-da.pdf",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Catalogue-Son-nhua-va-son-da.jpg",
+      "bytes": 6765741,
+      "pages": 22
+    },
+    {
+      "id": "revox-quy-trinh-son-nhua-noi-that-oto",
+      "title": "Quy trình sơn nhựa nội thất ô tô",
+      "category": "tai-lieu",
+      "description": "Các bước xử lý nền, chọn lót, pha sơn và hoàn thiện bề mặt nhựa.",
+      "status": "Tài liệu REVOX",
+      "type": "PDF",
+      "url": "documents/thu-vien/pdf/REVOX-Quy-trinh-son-nhua-noi-that-oto.pdf",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Quy-trinh-son-nhua-noi-that-oto.jpg",
+      "bytes": 913708,
+      "pages": 1
+    },
+    {
+      "id": "revox-quy-trinh-phuc-hoi-va-doi-mau-da",
+      "title": "Quy trình phục hồi và đổi màu da",
+      "category": "tai-lieu",
+      "description": "10 bước từ làm sạch, sửa chữa, tạo vân đến sơn màu và phủ hoàn thiện.",
+      "status": "Tài liệu REVOX",
+      "type": "PDF",
+      "url": "documents/thu-vien/pdf/REVOX-Quy-trinh-phuc-hoi-va-doi-mau-da.pdf",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Quy-trinh-phuc-hoi-va-doi-mau-da.jpg",
+      "bytes": 912965,
+      "pages": 1
+    },
+    {
+      "id": "revox-tong-quan-nganh-son-noi-that-oto-viet-lai",
       "title": "Tổng quan ngành phục hồi và sơn nội thất",
       "category": "tai-lieu",
       "description": "10 chủ đề dành cho khách hàng, garage, đối tác và người mới tìm hiểu ngành.",
-      "status": "Bản REVOX",
+      "status": "Tài liệu REVOX",
       "type": "PDF",
-      "url": "documents/thu-vien/pdf/REVOX-Tong-quan-nganh-phuc-hoi-son-noi-that-o-to.pdf",
-      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-phuc-hoi-son-noi-that-o-to.jpg",
-      "bytes": 630599,
-      "pages": 25
+      "url": "documents/thu-vien/pdf/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.pdf",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.jpg",
+      "bytes": 935100,
+      "pages": 11
     },
     {
       "id": "tong-quan-nganh-phuc-hoi-son-noi-that-o-to",
