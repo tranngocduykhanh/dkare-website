@@ -1,294 +1,14 @@
 {
   "products": [
     {
-      "id": "aoyate-1230d_803d_ba_sua_da_tong_hop",
-      "name": "Bả sửa da và phục hồi vân",
-      "code": "1230D / 803D",
-      "path": "san-pham/aoyate/1230d-ba-sua-da.html",
-      "image": "images/products/revox-packaging/revox-1230d-ba-sua-da.png",
-      "intro": "Bả lấp vùng lõm và hư hỏng bề mặt da trơn trước khi lên màu. Hồ sơ nhà cung cấp có hướng dẫn chà phẳng và ép lại vân trên vùng trám.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "repair",
-        "grain"
-      ],
-      "hold": false,
-      "note": "Không thay keo hoặc miếng gia cố cho lỗ/rách cần chịu lực. Mã hàng 1230D và model 803D cần đối chiếu trên quy cách giao.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-1230d-ba-sua-da.png",
-          "alt": "Thiết kế bao bì REVOX — Bả sửa da và phục hồi vân",
-          "caption": "Bao bì minh họa — Bả sửa da và phục hồi vân",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/1230d-ba-sua-da-02-cong-dung.svg",
-          "alt": "Công dụng — Bả sửa da và phục hồi vân",
-          "caption": "Công dụng — Bả sửa da và phục hồi vân",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1230d-ba-sua-da-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Bả sửa da và phục hồi vân",
-          "caption": "Bề mặt phù hợp — Bả sửa da và phục hồi vân",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1230d-ba-sua-da-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Bả sửa da và phục hồi vân",
-          "caption": "Cách dùng tham khảo — Bả sửa da và phục hồi vân",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1230d-ba-sua-da-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Bả sửa da và phục hồi vân",
-          "caption": "Lưu ý trước khi dùng — Bả sửa da và phục hồi vân",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-2009d_bo_tao_khuon_van_da",
-      "name": "Bộ A+B tạo khuôn vân da",
-      "code": "2009D",
-      "path": "san-pham/aoyate/2009d-bo-tao-khuon-van-da.html",
-      "image": "images/products/revox-packaging/revox-2009d-bo-tao-khuon-van-da.png",
-      "intro": "Bộ hai thành phần dùng sao chép vân da thành khuôn. Khuôn đã tạo được dùng để phục hồi vân trên vùng bả trước khi lên màu, phù hợp công việc sửa ghế ô tô, sofa và đồ da trơn.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "grain"
-      ],
-      "hold": false,
-      "note": "Không dùng cho da lộn, nubuck hoặc nỉ theo suy đoán. Không đổ A+B vào vùng hỏng hoặc pha vào sơn. Cần chốt nhiệt, thời gian và trạng thái bả trước khi ép.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-2009d-bo-tao-khuon-van-da.png",
-          "alt": "Thiết kế bao bì REVOX — Bộ A+B tạo khuôn vân da",
-          "caption": "Bao bì minh họa — Bộ A+B tạo khuôn vân da",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/2009d-bo-tao-khuon-van-da-02-cong-dung.svg",
-          "alt": "Công dụng — Bộ A+B tạo khuôn vân da",
-          "caption": "Công dụng — Bộ A+B tạo khuôn vân da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2009d-bo-tao-khuon-van-da-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Bộ A+B tạo khuôn vân da",
-          "caption": "Bề mặt phù hợp — Bộ A+B tạo khuôn vân da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2009d-bo-tao-khuon-van-da-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Bộ A+B tạo khuôn vân da",
-          "caption": "Cách dùng tham khảo — Bộ A+B tạo khuôn vân da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2009d-bo-tao-khuon-van-da-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Bộ A+B tạo khuôn vân da",
-          "caption": "Lưu ý trước khi dùng — Bộ A+B tạo khuôn vân da",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-04_bo_phuc_hoi_noi_that",
-      "name": "Bộ phục hồi da nội thất ô tô",
-      "code": "04",
-      "path": "san-pham/aoyate/04-bo-phuc-hoi-noi-that.html",
-      "image": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
-      "intro": "Bộ vật liệu cho các bước chuẩn bị bề mặt, trám sửa, lên màu và phủ hoàn thiện da nội thất ô tô. Có bốn cấu hình theo số chai màu.",
-      "industries": [
-        "auto"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "kit",
-        "prep",
-        "repair",
-        "color",
-        "finish"
-      ],
-      "hold": false,
-      "note": "Không mặc định sửa được nền đã mục, bong rộng hoặc mọi lỗ thủng. Bộ không có A+B tạo khuôn vân; súng phun và vật liệu gia cố không nằm trong danh sách cấu phần.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
-          "alt": "Thiết kế bao bì REVOX — Bộ phục hồi da nội thất ô tô",
-          "caption": "Bao bì minh họa — Bộ phục hồi da nội thất ô tô",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-02-cong-dung.svg",
-          "alt": "Công dụng — Bộ phục hồi da nội thất ô tô",
-          "caption": "Công dụng — Bộ phục hồi da nội thất ô tô",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Bộ phục hồi da nội thất ô tô",
-          "caption": "Bề mặt phù hợp — Bộ phục hồi da nội thất ô tô",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Bộ phục hồi da nội thất ô tô",
-          "caption": "Cách dùng tham khảo — Bộ phục hồi da nội thất ô tô",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Bộ phục hồi da nội thất ô tô",
-          "caption": "Lưu ý trước khi dùng — Bộ phục hồi da nội thất ô tô",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-1209d_co_dinh_goc_nuoc",
-      "name": "Chất cố định màu gốc nước 1209D",
-      "code": "1209D",
-      "path": "san-pham/aoyate/1209d-co-dinh-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-1209d-co-dinh-goc-nuoc.png",
-      "intro": "Lớp phủ sau bước lên màu trên da trơn. Trang bán có lựa chọn độ bóng để hoàn thiện theo yêu cầu bề mặt.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "finish"
-      ],
-      "hold": false,
-      "note": "Chọn đúng bản mờ/satin/bóng; tên chất cố định không chứng minh mọi biến thể phù hợp ghế mờ.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-1209d-co-dinh-goc-nuoc.png",
-          "alt": "Thiết kế bao bì REVOX — Chất cố định màu gốc nước 1209D",
-          "caption": "Bao bì minh họa — Chất cố định màu gốc nước 1209D",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/1209d-co-dinh-goc-nuoc-02-cong-dung.svg",
-          "alt": "Công dụng — Chất cố định màu gốc nước 1209D",
-          "caption": "Công dụng — Chất cố định màu gốc nước 1209D",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1209d-co-dinh-goc-nuoc-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất cố định màu gốc nước 1209D",
-          "caption": "Bề mặt phù hợp — Chất cố định màu gốc nước 1209D",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1209d-co-dinh-goc-nuoc-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất cố định màu gốc nước 1209D",
-          "caption": "Cách dùng tham khảo — Chất cố định màu gốc nước 1209D",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1209d-co-dinh-goc-nuoc-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 1209D",
-          "caption": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 1209D",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-705k_co_dinh_mau_goc_nuoc",
-      "name": "Chất cố định màu gốc nước 705K",
-      "code": "705K",
-      "path": "san-pham/aoyate/705k-co-dinh-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
-      "intro": "Lớp hoàn thiện cho da trơn sau lên màu, có các quy cách nhỏ đến can theo trang bán.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "finish"
-      ],
-      "hold": false,
-      "note": "Chưa chốt độ bóng và tương thích với từng màu. Không đồng nhất 1209D, 1203 hoặc mã 705K của hồ sơ gốc dầu.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
-          "alt": "Thiết kế bao bì REVOX — Chất cố định màu gốc nước 705K",
-          "caption": "Bao bì minh họa — Chất cố định màu gốc nước 705K",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-02-cong-dung.svg",
-          "alt": "Công dụng — Chất cố định màu gốc nước 705K",
-          "caption": "Công dụng — Chất cố định màu gốc nước 705K",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất cố định màu gốc nước 705K",
-          "caption": "Bề mặt phù hợp — Chất cố định màu gốc nước 705K",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất cố định màu gốc nước 705K",
-          "caption": "Cách dùng tham khảo — Chất cố định màu gốc nước 705K",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 705K",
-          "caption": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 705K",
-          "kind": "information"
-        }
-      ]
-    },
-    {
       "id": "aoyate-403d_lam_sach_nhe",
-      "name": "Chất làm sạch nhẹ cho da",
+      "name": "Dung dịch làm sạch da dịu nhẹ",
       "code": "403D",
       "path": "san-pham/aoyate/403d-lam-sach-nhe.html",
-      "image": "images/products/revox-packaging/revox-403d-lam-sach-nhe.png",
-      "intro": "Chất vệ sinh cho bước làm sạch bề mặt trước chăm sóc hoặc phục hồi. Catalog có nêu 403D trong quy trình sofa và ghế ô tô ở mức bẩn nhẹ.",
+      "image": "images/products/catalogue-20261103/01-0.svg",
+      "intro": "Làm sạch lớp mồ hôi, bụi và bẩn nhẹ trên bề mặt đồ da. Mức làm sạch dịu, đặc biệt phù hợp nhánh vệ sinh da aniline, da nhuộm thấm và da dầu/sáp có lớp hoàn thiện mỏng. Không thực hiện chức năng bóc lớp màu cũ.",
       "industries": [
-        "auto",
-        "other"
+        "auto"
       ],
       "surfaces": [
         "leather"
@@ -297,53 +17,29 @@
         "clean"
       ],
       "hold": false,
-      "note": "Không tự dùng trên mọi da hút nước hoặc vải tổng hợp. Không thay chất tẩy màng khi hệ sơn yêu cầu xử lý sâu.",
+      "note": "Thử ở vùng khuất, đặc biệt trên da nhuộm thấm hoặc lớp hoàn thiện mỏng. Không dùng thay chất bóc lớp phủ.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-403d-lam-sach-nhe.png",
-          "alt": "Thiết kế bao bì REVOX — Chất làm sạch nhẹ cho da",
-          "caption": "Bao bì minh họa — Chất làm sạch nhẹ cho da",
+          "path": "images/products/catalogue-20261103/01-0.svg",
+          "alt": "Dung dịch làm sạch da dịu nhẹ REVOX",
+          "caption": "Thiết kế bao bì MILD LEATHER CLEANER",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/403d-lam-sach-nhe-02-cong-dung.svg",
-          "alt": "Công dụng — Chất làm sạch nhẹ cho da",
-          "caption": "Công dụng — Chất làm sạch nhẹ cho da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/403d-lam-sach-nhe-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất làm sạch nhẹ cho da",
-          "caption": "Bề mặt phù hợp — Chất làm sạch nhẹ cho da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/403d-lam-sach-nhe-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất làm sạch nhẹ cho da",
-          "caption": "Cách dùng tham khảo — Chất làm sạch nhẹ cho da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/403d-lam-sach-nhe-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất làm sạch nhẹ cho da",
-          "caption": "Lưu ý trước khi dùng — Chất làm sạch nhẹ cho da",
-          "kind": "information"
         }
-      ]
+      ],
+      "catalogue_page": 4
     },
     {
       "id": "aoyate-412d_lam_sach_trung_binh_manh",
-      "name": "Chất làm sạch trung bình–mạnh",
+      "name": "Dung dịch làm sạch da chuyên sâu",
       "code": "412D",
       "path": "san-pham/aoyate/412d-lam-sach-trung-binh-manh.html",
-      "image": "images/products/revox-packaging/revox-412d-lam-sach-trung-binh-manh.png",
-      "intro": "Cleaner cho bề mặt cần xử lý mức bẩn cao hơn. Catalog đưa 412D vào nhánh vệ sinh sofa và ghế ô tô bị bẩn nặng.",
+      "image": "images/products/catalogue-20261103/01-1.svg",
+      "intro": "Dung dịch làm sạch cho da trơn; loại bẩn bề mặt và một số vết lem màu thuốc nhuộm nhẹ. Phù hợp bước xử lý khi mức vệ sinh nhẹ chưa đủ. Khả năng loại vết phụ thuộc lớp màu, loại vết bẩn và tình trạng da.",
       "industries": [
-        "auto",
-        "other"
+        "auto"
       ],
       "surfaces": [
         "leather"
@@ -352,325 +48,494 @@
         "clean"
       ],
       "hold": false,
-      "note": "Cần thử lớp màu cũ trước sử dụng. Không dùng chỉ vì muốn tăng số bước trong quy trình.",
+      "note": "Kiểm tra lớp màu khi lau. Xử lý lem màu phụ thuộc loại vết và lớp hoàn thiện; không bảo đảm tẩy sạch mọi trường hợp.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-412d-lam-sach-trung-binh-manh.png",
-          "alt": "Thiết kế bao bì REVOX — Chất làm sạch trung bình–mạnh",
-          "caption": "Bao bì minh họa — Chất làm sạch trung bình–mạnh",
+          "path": "images/products/catalogue-20261103/01-1.svg",
+          "alt": "Dung dịch làm sạch da chuyên sâu REVOX",
+          "caption": "Thiết kế bao bì INTENSIVE LEATHER CLEANER",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/412d-lam-sach-trung-binh-manh-02-cong-dung.svg",
-          "alt": "Công dụng — Chất làm sạch trung bình–mạnh",
-          "caption": "Công dụng — Chất làm sạch trung bình–mạnh",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/412d-lam-sach-trung-binh-manh-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất làm sạch trung bình–mạnh",
-          "caption": "Bề mặt phù hợp — Chất làm sạch trung bình–mạnh",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/412d-lam-sach-trung-binh-manh-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất làm sạch trung bình–mạnh",
-          "caption": "Cách dùng tham khảo — Chất làm sạch trung bình–mạnh",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/412d-lam-sach-trung-binh-manh-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất làm sạch trung bình–mạnh",
-          "caption": "Lưu ý trước khi dùng — Chất làm sạch trung bình–mạnh",
-          "kind": "information"
         }
-      ]
+      ],
+      "catalogue_page": 5
+    },
+    {
+      "id": "revox-catalogue-01-2",
+      "path": "san-pham/son-da/leather-prep.html",
+      "name": "Dung dịch xử lý da trước sơn",
+      "code": "402D",
+      "image": "images/products/catalogue-20261103/01-2.webp",
+      "intro": "Làm sạch mạnh các chất bám khó, dầu, sáp và mực trong công việc phục hồi da trơn. Có khả năng loại lớp phủ bảo vệ hoặc lớp hoàn thiện cũ; vì vậy cần phân biệt với chất vệ sinh dùng hằng ngày.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "prep"
+      ],
+      "hold": false,
+      "note": "Có thể lấy đi lớp màu/lớp hoàn thiện. Dùng trong nhánh phục hồi có kiểm soát, không vệ sinh hằng ngày mặc định.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/01-2.webp",
+          "alt": "Dung dịch xử lý da trước sơn REVOX",
+          "caption": "Thiết kế bao bì LEATHER PREP",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 6
+    },
+    {
+      "id": "revox-catalogue-02-2",
+      "path": "san-pham/son-da/leather-repair-adhesive.html",
+      "name": "Keo dán sửa chữa da",
+      "code": "1225D",
+      "image": "images/products/catalogue-20261103/02-2.svg",
+      "intro": "Keo mềm dùng liên kết phần da bị rách, nứt tách hoặc mép bong trên đồ da trơn. Sử dụng ở bước sửa nền trước bả bề mặt, màu và lớp hoàn thiện. Không đồng nhất với chất tăng bám dùng giữa nền và lớp sơn.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "adhesive",
+        "repair"
+      ],
+      "hold": false,
+      "note": "Tài liệu không ghi thời gian đóng rắn hoặc tỷ lệ pha. Không thay bằng chất tăng bám sơn.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/02-2.svg",
+          "alt": "Keo dán sửa chữa da REVOX",
+          "caption": "Thiết kế bao bì LEATHER REPAIR ADHESIVE",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 7
+    },
+    {
+      "id": "aoyate-1230d_803d_ba_sua_da_tong_hop",
+      "name": "Kem bả mềm sửa vết nứt da",
+      "code": "1230D",
+      "path": "san-pham/aoyate/1230d-ba-sua-da.html",
+      "image": "images/products/catalogue-20261103/02-3.svg",
+      "intro": "Kem bả dạng sánh dùng sửa vùng da trơn bị mòn, lõm và khuyết bề mặt. Giúp làm đầy và tạo lại mặt nền cho các bước nhám, phục hồi vân và sơn màu. Không thay keo dán cho vết rách hoặc nền chịu lực bị suy yếu.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "repair"
+      ],
+      "hold": false,
+      "note": "Hướng dẫn kỹ thuật ghi thường đến ngày hôm sau mới khô hoàn toàn; thời gian thực phụ thuộc vùng sửa. Không thay keo dán rách.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/02-3.svg",
+          "alt": "Kem bả mềm sửa vết nứt da REVOX",
+          "caption": "Thiết kế bao bì FLEXIBLE LEATHER FILLER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 8
+    },
+    {
+      "id": "aoyate-2009d_bo_tao_khuon_van_da",
+      "name": "Chất sao chép vân da A+B",
+      "code": "2009D A+B",
+      "path": "san-pham/aoyate/2009d-bo-tao-khuon-van-da.html",
+      "image": "images/products/catalogue-20261103/12-5.webp",
+      "intro": "Chất sao chép vân da hai thành phần, dùng chế khuôn lấy vân từ vùng da trơn nguyên để phục hồi vùng mất vân. Khuôn được tạo có thể dùng lại theo tình trạng; đây là hóa chất hai thành phần, không phải gói sản phẩm chăm sóc ghép nhiều công dụng.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "grain",
+        "repair"
+      ],
+      "hold": false,
+      "note": "A:B = 10:1; chưa có đơn vị cân/đong và thời gian đóng rắn cụ thể. Phương pháp ép khuôn nóng chỉ áp dụng trên vùng sửa có khả năng chịu nhiệt phù hợp.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/12-5.webp",
+          "alt": "Chất sao chép vân da A+B REVOX",
+          "caption": "Thiết kế bao bì GRAIN MOULD COMPOUND A+B",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 9
+    },
+    {
+      "id": "revox-catalogue-03-1",
+      "path": "san-pham/son-da/leather-adhesion-coat.html",
+      "name": "Lớp lót tăng bám cho da",
+      "code": "1608D",
+      "image": "images/products/catalogue-20261103/03-1.webp",
+      "intro": "Lớp trung gian dùng trước màu trong hoàn thiện da, giúp liên kết bề mặt da với vật liệu màu. Được sử dụng ở phần lớp nền/giữa của hệ; không dùng cho da dầu/sáp và không thay keo sửa rách.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "primer"
+      ],
+      "hold": false,
+      "note": "Không dùng trên da dầu/sáp. Không thay keo dán rách; thời gian chuyển lớp cần theo hướng dẫn đúng hệ.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/03-1.webp",
+          "alt": "Lớp lót tăng bám cho da REVOX",
+          "caption": "Thiết kế bao bì LEATHER ADHESION COAT",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 10
+    },
+    {
+      "id": "aoyate-1307a_son_phuc_hoi_doi_mau_goc_nuoc",
+      "name": "Sơn màu phục hồi da",
+      "code": "1302A/1303A/1305A/1306A/1307A/1308A/1309A/1310A",
+      "path": "san-pham/aoyate/1307a-son-phuc-hoi-da.html",
+      "image": "images/products/catalogue-20261103/03-0.webp",
+      "intro": "Sơn màu gốc nước dùng lên màu, phục hồi và đổi màu da trơn trên ghế và chi tiết bọc da nội thất phù hợp. Định hướng tạo lớp màu mỏng để giữ chi tiết vân và cảm giác bề mặt. Có thể thi công bằng cọ hoặc súng phun; hoàn thiện theo hệ cố định/phủ cuối phù hợp.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "color"
+      ],
+      "hold": false,
+      "note": "Dùng cho da trơn đã chuẩn bị nền; không áp dụng công thức này lên da lộn. Mức bóng hoàn thiện phụ thuộc cả lớp màu và lớp phủ cuối.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/03-0.webp",
+          "alt": "Sơn màu phục hồi da REVOX",
+          "caption": "Thiết kế bao bì LEATHER COLOUR COAT",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 11
     },
     {
       "id": "aoyate-806d_dung_dich_pha_loang",
-      "name": "Chất pha loãng sơn da gốc nước",
+      "name": "Chất pha loãng sơn gốc nước",
       "code": "806D",
       "path": "san-pham/aoyate/806d-pha-loang-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-806d-pha-loang-goc-nuoc.png",
-      "intro": "Vật liệu phối với sơn sửa da gốc nước phù hợp để điều chỉnh độ đặc cho thi công, nhất là khi dùng súng phun.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "thinner"
-      ],
-      "hold": false,
-      "note": "Không dùng trực tiếp như dưỡng da; không pha vào mọi keo/bả/lớp phủ. Không thay dung dịch rửa súng 401A.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-806d-pha-loang-goc-nuoc.png",
-          "alt": "Thiết kế bao bì REVOX — Chất pha loãng sơn da gốc nước",
-          "caption": "Bao bì minh họa — Chất pha loãng sơn da gốc nước",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/806d-pha-loang-goc-nuoc-02-cong-dung.svg",
-          "alt": "Công dụng — Chất pha loãng sơn da gốc nước",
-          "caption": "Công dụng — Chất pha loãng sơn da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/806d-pha-loang-goc-nuoc-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất pha loãng sơn da gốc nước",
-          "caption": "Bề mặt phù hợp — Chất pha loãng sơn da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/806d-pha-loang-goc-nuoc-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất pha loãng sơn da gốc nước",
-          "caption": "Cách dùng tham khảo — Chất pha loãng sơn da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/806d-pha-loang-goc-nuoc-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất pha loãng sơn da gốc nước",
-          "caption": "Lưu ý trước khi dùng — Chất pha loãng sơn da gốc nước",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-1708d_xu_ly_nen_da_nut",
-      "name": "Chất xử lý nền da nứt",
-      "code": "1708D",
-      "path": "san-pham/aoyate/1708d-xu-ly-nen-da-nut.html",
-      "image": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
-      "intro": "Vật liệu hỗ trợ kết dính vùng bề mặt nứt và làm phẳng sơ bộ trước công đoạn sửa và lên màu.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "prep",
-        "repair"
-      ],
-      "hold": false,
-      "note": "Dùng riêng không phục hồi hoàn chỉnh theo chính hướng dẫn nguồn. Không thay bả, keo dán hoặc tự đồng nhất với lót tăng bám.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
-          "alt": "Thiết kế bao bì REVOX — Chất xử lý nền da nứt",
-          "caption": "Bao bì minh họa — Chất xử lý nền da nứt",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-02-cong-dung.svg",
-          "alt": "Công dụng — Chất xử lý nền da nứt",
-          "caption": "Công dụng — Chất xử lý nền da nứt",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất xử lý nền da nứt",
-          "caption": "Bề mặt phù hợp — Chất xử lý nền da nứt",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất xử lý nền da nứt",
-          "caption": "Cách dùng tham khảo — Chất xử lý nền da nứt",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất xử lý nền da nứt",
-          "caption": "Lưu ý trước khi dùng — Chất xử lý nền da nứt",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "path": "san-pham/son-nhua/fvn.html",
-      "name": "Dung môi pha sơn REVOX",
-      "image": "images/products/revox-packaging/revox-fvn.png",
-      "id": "revox-fvn",
-      "code": "FVN",
-      "intro": "Dành cho hệ sơn nhựa nội thất REVOX; chọn đúng bề mặt và vật liệu tương thích.",
+      "image": "images/products/catalogue-20261103/03-3.webp",
+      "intro": "Chất pha loãng chuyên đi cùng sơn sửa chữa, phục hồi và đổi màu da gốc nước. Điều chỉnh hỗn hợp trước thi công phun; không dùng thay chất tạo màng hoặc chất cố định màu.",
       "industries": [
         "auto"
       ],
       "surfaces": [
-        "plastic"
+        "leather"
       ],
       "functions": [
         "thinner"
       ],
       "hold": false,
-      "note": "Không mặc định dùng cho sơn da gốc nước.",
+      "note": "Chưa có cơ sở cân theo gram hay đong theo ml được cung cấp. Không dùng FVN pha nhựa thay 806D.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-fvn.png",
-          "alt": "Thiết kế bao bì REVOX — Dung môi pha sơn REVOX",
-          "caption": "Bao bì minh họa — Dung môi pha sơn REVOX",
+          "path": "images/products/catalogue-20261103/03-3.webp",
+          "alt": "Chất pha loãng sơn gốc nước REVOX",
+          "caption": "Thiết kế bao bì WATER-BASED REDUCER",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-fvn-02-cong-dung.svg",
-          "alt": "Công dụng — Dung môi pha sơn REVOX",
-          "caption": "Công dụng — Dung môi pha sơn REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-fvn-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Dung môi pha sơn REVOX",
-          "caption": "Bề mặt phù hợp — Dung môi pha sơn REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-fvn-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Dung môi pha sơn REVOX",
-          "caption": "Cách dùng tham khảo — Dung môi pha sơn REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-fvn-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Dung môi pha sơn REVOX",
-          "caption": "Lưu ý trước khi dùng — Dung môi pha sơn REVOX",
-          "kind": "information"
         }
-      ]
+      ],
+      "catalogue_page": 12
     },
     {
-      "id": "aoyate-1201d_1252d_kem_bo_sung_mau",
-      "name": "Kem bổ sung màu da",
-      "code": "1201D–1252D",
-      "path": "san-pham/aoyate/1201d-1252d-kem-bo-sung-mau.html",
-      "image": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
-      "intro": "Kem bổ sung màu bề mặt cho vùng da trơn bạc màu hoặc mòn màu. Có nhiều lựa chọn màu theo trang bán, cần phối phù hợp màu và độ bóng của đồ da.",
+      "id": "revox-catalogue-03-2",
+      "path": "san-pham/son-da/film-forming-binder.html",
+      "name": "Chất tạo màng liên kết màu",
+      "code": "908D",
+      "image": "images/products/catalogue-20261103/03-2.webp",
+      "intro": "Chất tạo màng phối với kem màu gốc nước, bổ sung phần nhựa liên kết màu và hỗ trợ độ kết dính của hỗn hợp. Đây là thành phần công thức lớp màu, không phải chất pha loãng và không phải chất liên kết ngang.",
       "industries": [
-        "auto",
-        "other"
+        "auto"
       ],
       "surfaces": [
         "leather"
       ],
       "functions": [
-        "color"
+        "thinner"
       ],
       "hold": false,
-      "note": "Thông số nguồn loại trừ da bóng patent, nubuck và da mặt lông. Kem bổ sung màu không thay bả trám hoặc keo dán.",
+      "note": "Không có tỷ lệ cố định áp dụng cho mọi kem màu. Công thức 1:0,2:0,3 chỉ dùng khi đúng hệ và mã thành phần đã được xác nhận.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
-          "alt": "Thiết kế bao bì REVOX — Kem bổ sung màu da",
-          "caption": "Bao bì minh họa — Kem bổ sung màu da",
+          "path": "images/products/catalogue-20261103/03-2.webp",
+          "alt": "Chất tạo màng liên kết màu REVOX",
+          "caption": "Thiết kế bao bì FILM-FORMING BINDER",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-02-cong-dung.svg",
-          "alt": "Công dụng — Kem bổ sung màu da",
-          "caption": "Công dụng — Kem bổ sung màu da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Kem bổ sung màu da",
-          "caption": "Bề mặt phù hợp — Kem bổ sung màu da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Kem bổ sung màu da",
-          "caption": "Cách dùng tham khảo — Kem bổ sung màu da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Kem bổ sung màu da",
-          "caption": "Lưu ý trước khi dùng — Kem bổ sung màu da",
-          "kind": "information"
         }
-      ]
+      ],
+      "catalogue_page": 13
     },
     {
-      "id": "aoyate-809g_keo_mem_dan_da",
-      "name": "Keo mềm dán sửa da",
-      "code": "809G",
-      "path": "san-pham/aoyate/809g-keo-mem-dan-da.html",
-      "image": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
-      "intro": "Keo dùng dán vùng da trơn rách, nứt hoặc bong mép trước các công đoạn sửa và hoàn thiện màu.",
+      "id": "revox-catalogue-03-5",
+      "path": "san-pham/son-da/water-based-matting-agent.html",
+      "name": "Chất làm mờ sơn gốc nước",
+      "code": "1218D",
+      "image": "images/products/catalogue-20261103/03-5.webp",
+      "intro": "Phụ gia gốc nước dùng giảm độ bóng của sơn phục hồi da, phù hợp khi lớp màu gốc có độ bóng cao hơn mẫu cần đạt. Trộn trong sơn để điều chỉnh hiệu ứng; không dùng riêng như lớp phủ bảo vệ cuối.",
       "industries": [
-        "auto",
-        "other"
+        "auto"
       ],
       "surfaces": [
         "leather"
       ],
       "functions": [
-        "repair"
+        "thinner"
       ],
       "hold": false,
-      "note": "Không phải keo dán trần xe. Lỗ hoặc vùng rách chịu lực cần đánh giá vật liệu gia cố; không tự gộp với keo 1225D.",
+      "note": "Không dùng riêng. Không tự áp dải 20–50% vào lớp phủ 1208D-2 hoặc 1209D; lớp phủ bóng có thể làm thay đổi hiệu ứng sau cùng.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
-          "alt": "Thiết kế bao bì REVOX — Keo mềm dán sửa da",
-          "caption": "Bao bì minh họa — Keo mềm dán sửa da",
+          "path": "images/products/catalogue-20261103/03-5.webp",
+          "alt": "Chất làm mờ sơn gốc nước REVOX",
+          "caption": "Thiết kế bao bì WATER-BASED MATTING AGENT",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-02-cong-dung.svg",
-          "alt": "Công dụng — Keo mềm dán sửa da",
-          "caption": "Công dụng — Keo mềm dán sửa da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Keo mềm dán sửa da",
-          "caption": "Bề mặt phù hợp — Keo mềm dán sửa da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Keo mềm dán sửa da",
-          "caption": "Cách dùng tham khảo — Keo mềm dán sửa da",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Keo mềm dán sửa da",
-          "caption": "Lưu ý trước khi dùng — Keo mềm dán sửa da",
-          "kind": "information"
         }
-      ]
+      ],
+      "catalogue_page": 14
+    },
+    {
+      "id": "aoyate-2008d_lien_ket_cheo_goc_nuoc",
+      "name": "Chất liên kết ngang cho sơn da",
+      "code": "2008D",
+      "path": "san-pham/aoyate/2008d-lien-ket-cheo.html",
+      "image": "images/products/catalogue-20261103/03-4.svg",
+      "intro": "Phụ gia liên kết ngang dùng cho lớp sơn da gốc nước tương thích. Định hướng cải thiện liên kết lớp phủ và khả năng chịu ma sát khô/ẩm, hạn chế dính lớp. Chỉ sử dụng khi công thức cho phép; không coi là phụ gia bắt buộc cho mọi lớp.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "thinner"
+      ],
+      "hold": false,
+      "note": "Không lấy tỷ lệ crosslinker hãng khác áp sang; không thay binder hoặc chất pha loãng.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/03-4.svg",
+          "alt": "Chất liên kết ngang cho sơn da REVOX",
+          "caption": "Thiết kế bao bì LEATHER CROSSLINKER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 15
+    },
+    {
+      "id": "revox-catalogue-12-0",
+      "path": "san-pham/son-da/leather-finish.html",
+      "name": "Lớp phủ hoàn thiện da",
+      "code": "1208D-2",
+      "image": "images/products/catalogue-20261103/12-0.webp",
+      "intro": "Nhựa hoàn thiện gốc nước dạng nhũ tương anion, kết hợp acrylic và PU. Tạo màng mỏng, mềm và có độ bóng; định hướng lớp cố định/hoàn thiện đồ da nội thất. Chức năng bao gồm liên kết lớp, dàn đều bề mặt và chịu lau khô/ẩm theo mô tả sản phẩm; chưa có kết quả thử định lượng để ghi cấp độ bền.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Sản phẩm có độ bóng; không mô tả là phủ mờ/satin. Chọn theo mẫu thực tế và kiểm tra tương thích với lớp màu.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/12-0.webp",
+          "alt": "Lớp phủ hoàn thiện da REVOX",
+          "caption": "Thiết kế bao bì LEATHER FINISH",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 16
+    },
+    {
+      "id": "aoyate-1209d_co_dinh_goc_nuoc",
+      "name": "Chất cố định màu da",
+      "code": "1209D",
+      "path": "san-pham/aoyate/1209d-co-dinh-goc-nuoc.html",
+      "image": "images/products/catalogue-20261103/12-1.webp",
+      "intro": "Chất cố định gốc nước đi cùng sơn phục hồi da trơn; dùng được trên nền da thật, PU và da nhân tạo phù hợp. Hỗ trợ giữ phần màu chưa liên kết, tăng độ đầy màu, cảm giác và độ bóng bề mặt. Không mặc định là phủ cuối mờ.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Có thể tăng độ bóng. Không dùng như lớp phủ mờ khi chưa có công thức và mẫu chứng minh hiệu ứng phù hợp.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/12-1.webp",
+          "alt": "Chất cố định màu da REVOX",
+          "caption": "Thiết kế bao bì LEATHER COLOUR FIXATIVE",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 17
+    },
+    {
+      "id": "revox-catalogue-04-4",
+      "path": "san-pham/son-da/leather-care-lotion.html",
+      "name": "Dung dịch chăm sóc da",
+      "code": "305D",
+      "image": "images/products/catalogue-20261103/04-4.webp",
+      "intro": "Dung dịch chăm sóc hằng ngày cho đồ da thật trơn, có nêu sofa và ghế ô tô. Hỗ trợ làm sạch nhẹ và chăm sóc bề mặt. Phù hợp nhánh bảo dưỡng sau vệ sinh, không dùng thay chất cố định hoặc lớp phủ sau sơn.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Dùng cho chăm sóc, không thay topcoat sau sơn. Nhánh phun “pha loãng 3–4 lần” chưa rõ cách tính và chất pha; dùng hướng dẫn thoa đã mô tả.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/04-4.webp",
+          "alt": "Dung dịch chăm sóc da REVOX",
+          "caption": "Thiết kế bao bì LEATHER CARE LOTION",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 18
+    },
+    {
+      "id": "revox-catalogue-12-4",
+      "path": "san-pham/son-da/leather-care-cream.html",
+      "name": "Kem chăm sóc da",
+      "code": "801D",
+      "image": "images/products/catalogue-20261103/12-4.svg",
+      "intro": "Kem chăm sóc dạng trắng dùng trên da thật trơn trên ghế và chi tiết bọc nội thất phù hợp. Hỗ trợ vệ sinh nhẹ, chăm sóc và làm dịu bề mặt. Không dùng trên da lộn, nubuck hoặc các nền lông nhung.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Không dùng cho da lộn/nubuck. Kiểm tra độ bóng, độ trơn và phần dư trên ghế. Không áp dụng ngay trên lớp sơn mới chưa đạt điều kiện chăm sóc.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/12-4.svg",
+          "alt": "Kem chăm sóc da REVOX",
+          "caption": "Thiết kế bao bì LEATHER CARE CREAM",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 19
+    },
+    {
+      "id": "revox-catalogue-02-1",
+      "path": "san-pham/son-da/leather-softener.html",
+      "name": "Dung dịch làm mềm da",
+      "code": "501D",
+      "image": "images/products/catalogue-20261103/02-1.webp",
+      "intro": "Hỗ trợ phục hồi độ mềm và độ dẻo của da thật trơn bị khô cứng, đặc biệt các loại da bò, da cừu và đồ da thiếu dầu theo thời gian. Có thể làm thay đổi sắc độ da thuộc thảo mộc. Không phải vật liệu trám nứt hoặc dán rách.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Không dùng da lộn/nubuck. Có thể làm sẫm da thuộc thảo mộc. Nhánh sơn lại cần xử lý dầu/dư lượng theo quy trình riêng.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/02-1.webp",
+          "alt": "Dung dịch làm mềm da REVOX",
+          "caption": "Thiết kế bao bì LEATHER SOFTENER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 20
     },
     {
       "path": "san-pham/son-nhua/vpl.html",
-      "name": "Sơn nhựa nội thất ô tô REVOX VPL",
-      "image": "images/products/revox-packaging/revox-vpl-4kg.png",
+      "name": "Sơn nhựa nội thất VPL",
+      "image": "images/products/catalogue-20261103/plastic-vpl.webp",
       "id": "revox-dn-1",
       "code": "VPL",
-      "intro": "Sơn gốc dầu dành cho nhựa nội thất ô tô. Quy cách 1 kg và 4 kg; chọn quy trình theo vật liệu thực tế.",
+      "intro": "Sơn gốc dầu dùng phục hồi màu cũ hoặc đổi màu chi tiết nhựa nội thất, hoàn thiện mờ theo yêu cầu hệ. Kết hợp xử lý nền theo đúng loại nhựa trước khi lên màu.",
       "industries": [
         "auto"
       ],
@@ -681,40 +546,16 @@
         "color"
       ],
       "hold": false,
-      "note": "Không mặc định dùng cho sơn da gốc nước.",
+      "note": "Lớp trắng hỗ trợ chuyển nền tối sang sáng, không thay sơn lót bám dính. Giữ vân; không dồn sơn vào khe, mép, cơ cấu và vùng chức năng.",
       "variants": [],
       "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "imageNote": "Thiết kế bao bì REVOX",
       "images": [
         {
-          "path": "images/products/revox-packaging/revox-vpl-4kg.png",
-          "alt": "Thiết kế bao bì REVOX — Sơn REVOX cho nhựa",
-          "caption": "Bao bì minh họa — Sơn REVOX cho nhựa",
+          "path": "images/products/catalogue-20261103/plastic-vpl.webp",
+          "alt": "Sơn nhựa nội thất VPL REVOX",
+          "caption": "Thiết kế bao bì PLASTIC COATING",
           "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-dn-1-02-cong-dung.svg",
-          "alt": "Công dụng — Sơn REVOX cho nhựa",
-          "caption": "Công dụng — Sơn REVOX cho nhựa",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-dn-1-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Sơn REVOX cho nhựa",
-          "caption": "Bề mặt phù hợp — Sơn REVOX cho nhựa",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-dn-1-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Sơn REVOX cho nhựa",
-          "caption": "Cách dùng tham khảo — Sơn REVOX cho nhựa",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-dn-1-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Sơn REVOX cho nhựa",
-          "caption": "Lưu ý trước khi dùng — Sơn REVOX cho nhựa",
-          "kind": "information"
         }
       ],
       "colorPalette": "assets/data/vpl-colors.json",
@@ -959,6 +800,442 @@
           "name": "Xanh đại dương",
           "ralReference": "RAL 5020"
         }
+      ],
+      "catalogue_page": 21
+    },
+    {
+      "id": "revox-catalogue-plastic-tpl",
+      "path": "san-pham/son-nhua/tpl.html",
+      "name": "Sơn nhựa nội thất TPL",
+      "code": "TPL",
+      "image": "images/products/catalogue-20261103/plastic-tpl.webp",
+      "intro": "Dòng sơn cho công việc phục hồi và đổi màu nhựa nội thất ô tô. TPL được lựa chọn theo yêu cầu màu sắc, bề mặt hoàn thiện và quy trình thi công của từng công việc.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "plastic"
+      ],
+      "functions": [
+        "color"
+      ],
+      "hold": false,
+      "note": "Chọn sơn, dung môi và chế độ làm khô theo cùng hệ sản phẩm.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/plastic-tpl.webp",
+          "alt": "Sơn nhựa nội thất TPL REVOX",
+          "caption": "Thiết kế bao bì PLASTIC COATING",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 22
+    },
+    {
+      "path": "san-pham/son-nhua/lpp.html",
+      "name": "Sơn lót cho nhựa PP",
+      "image": "images/products/catalogue-20261103/plastic-lpp.svg",
+      "id": "revox-lpp",
+      "code": "LPP",
+      "intro": "Lớp lót dùng để chuẩn bị bề mặt nhựa PP trước khi thi công sơn màu trong hệ sơn nhựa nội thất REVOX.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "plastic"
+      ],
+      "functions": [
+        "primer"
+      ],
+      "hold": false,
+      "note": "Không dùng LPP thay cho lót POM/PA6 hoặc lót da.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/plastic-lpp.svg",
+          "alt": "Sơn lót cho nhựa PP REVOX",
+          "caption": "Thiết kế bao bì PP PRIMER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 23
+    },
+    {
+      "path": "san-pham/son-nhua/lpom.html",
+      "name": "Sơn lót cho nhựa POM và PA6",
+      "image": "images/products/catalogue-20261103/plastic-lpom.svg",
+      "id": "revox-lpom",
+      "code": "LPOM",
+      "intro": "Lớp lót dùng trong bước xử lý bề mặt POM và PA6 trước khi lên màu. Giải pháp được lựa chọn theo đúng loại nhựa và tình trạng chi tiết.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "plastic"
+      ],
+      "functions": [
+        "primer"
+      ],
+      "hold": false,
+      "note": "Kiểm tra cả vật liệu nền và lớp phủ cũ trước khi chọn phương án xử lý.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/plastic-lpom.svg",
+          "alt": "Sơn lót cho nhựa POM và PA6 REVOX",
+          "caption": "Thiết kế bao bì POM / PA6 PRIMER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 24
+    },
+    {
+      "path": "san-pham/son-nhua/fvn.html",
+      "name": "Dung môi pha sơn nhựa",
+      "image": "images/products/catalogue-20261103/plastic-fvn.svg",
+      "id": "revox-fvn",
+      "code": "FVN",
+      "intro": "Dung môi dùng để pha hệ sơn nhựa REVOX tương thích, hỗ trợ điều chỉnh hỗn hợp sơn cho công đoạn thi công.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "plastic"
+      ],
+      "functions": [
+        "thinner"
+      ],
+      "hold": false,
+      "note": "Bảo quản kín, thông gió và tránh nguồn gây cháy theo phiếu an toàn của sản phẩm.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/plastic-fvn.svg",
+          "alt": "Dung môi pha sơn nhựa REVOX",
+          "caption": "Thiết kế bao bì PAINT THINNER",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 25
+    },
+    {
+      "id": "revox-son-ni",
+      "code": "Đang cập nhật",
+      "name": "Sơn nỉ nội thất ô tô",
+      "path": "san-pham/son-ni/den.html",
+      "image": "images/products/catalogue-20261103/08-1.webp",
+      "intro": "Dòng sơn dành cho nhu cầu phục hồi màu vải/nỉ nội thất. Chưa có tài liệu hãng để xác nhận hiệu năng, độ mềm sau phun hoặc độ bền màu.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "fabric"
+      ],
+      "functions": [
+        "color"
+      ],
+      "hold": false,
+      "note": "Không dùng sơn da hoặc màu nhuộm da lộn thay trực tiếp. Không tự đặt tỷ lệ pha, nhiệt sấy hay thời gian khô.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Thiết kế bao bì REVOX",
+      "images": [
+        {
+          "path": "images/products/catalogue-20261103/08-1.webp",
+          "alt": "Sơn nỉ nội thất ô tô REVOX",
+          "caption": "Thiết kế bao bì FABRIC COLOUR COAT",
+          "kind": "mockup"
+        }
+      ],
+      "catalogue_page": 26,
+      "status": "awaiting_details"
+    },
+    {
+      "id": "aoyate-04_bo_phuc_hoi_noi_that",
+      "name": "Bộ phục hồi da nội thất ô tô",
+      "code": "04",
+      "path": "san-pham/aoyate/04-bo-phuc-hoi-noi-that.html",
+      "image": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
+      "intro": "Bộ vật liệu cho các bước chuẩn bị bề mặt, trám sửa, lên màu và phủ hoàn thiện da nội thất ô tô. Có bốn cấu hình theo số chai màu.",
+      "industries": [
+        "auto"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "kit",
+        "prep",
+        "repair",
+        "color",
+        "finish"
+      ],
+      "hold": false,
+      "note": "Không mặc định sửa được nền đã mục, bong rộng hoặc mọi lỗ thủng. Bộ không có A+B tạo khuôn vân; súng phun và vật liệu gia cố không nằm trong danh sách cấu phần.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "images": [
+        {
+          "path": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
+          "alt": "Thiết kế bao bì REVOX — Bộ phục hồi da nội thất ô tô",
+          "caption": "Bao bì minh họa — Bộ phục hồi da nội thất ô tô",
+          "kind": "mockup"
+        },
+        {
+          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-02-cong-dung.svg",
+          "alt": "Công dụng — Bộ phục hồi da nội thất ô tô",
+          "caption": "Công dụng — Bộ phục hồi da nội thất ô tô",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-03-be-mat.svg",
+          "alt": "Bề mặt phù hợp — Bộ phục hồi da nội thất ô tô",
+          "caption": "Bề mặt phù hợp — Bộ phục hồi da nội thất ô tô",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-04-cach-dung.svg",
+          "alt": "Cách dùng tham khảo — Bộ phục hồi da nội thất ô tô",
+          "caption": "Cách dùng tham khảo — Bộ phục hồi da nội thất ô tô",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/04-bo-phuc-hoi-noi-that-05-luu-y.svg",
+          "alt": "Lưu ý trước khi dùng — Bộ phục hồi da nội thất ô tô",
+          "caption": "Lưu ý trước khi dùng — Bộ phục hồi da nội thất ô tô",
+          "kind": "information"
+        }
+      ]
+    },
+    {
+      "id": "aoyate-705k_co_dinh_mau_goc_nuoc",
+      "name": "Chất cố định màu gốc nước 705K",
+      "code": "705K",
+      "path": "san-pham/aoyate/705k-co-dinh-goc-nuoc.html",
+      "image": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
+      "intro": "Lớp hoàn thiện cho da trơn sau lên màu, có các quy cách nhỏ đến can theo trang bán.",
+      "industries": [
+        "auto",
+        "other"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "finish"
+      ],
+      "hold": false,
+      "note": "Chưa chốt độ bóng và tương thích với từng màu. Không đồng nhất 1209D, 1203 hoặc mã 705K của hồ sơ gốc dầu.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "images": [
+        {
+          "path": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
+          "alt": "Thiết kế bao bì REVOX — Chất cố định màu gốc nước 705K",
+          "caption": "Bao bì minh họa — Chất cố định màu gốc nước 705K",
+          "kind": "mockup"
+        },
+        {
+          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-02-cong-dung.svg",
+          "alt": "Công dụng — Chất cố định màu gốc nước 705K",
+          "caption": "Công dụng — Chất cố định màu gốc nước 705K",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-03-be-mat.svg",
+          "alt": "Bề mặt phù hợp — Chất cố định màu gốc nước 705K",
+          "caption": "Bề mặt phù hợp — Chất cố định màu gốc nước 705K",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-04-cach-dung.svg",
+          "alt": "Cách dùng tham khảo — Chất cố định màu gốc nước 705K",
+          "caption": "Cách dùng tham khảo — Chất cố định màu gốc nước 705K",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/705k-co-dinh-goc-nuoc-05-luu-y.svg",
+          "alt": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 705K",
+          "caption": "Lưu ý trước khi dùng — Chất cố định màu gốc nước 705K",
+          "kind": "information"
+        }
+      ]
+    },
+    {
+      "id": "aoyate-1708d_xu_ly_nen_da_nut",
+      "name": "Chất xử lý nền da nứt",
+      "code": "1708D",
+      "path": "san-pham/aoyate/1708d-xu-ly-nen-da-nut.html",
+      "image": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
+      "intro": "Vật liệu hỗ trợ kết dính vùng bề mặt nứt và làm phẳng sơ bộ trước công đoạn sửa và lên màu.",
+      "industries": [
+        "auto",
+        "other"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "prep",
+        "repair"
+      ],
+      "hold": false,
+      "note": "Dùng riêng không phục hồi hoàn chỉnh theo chính hướng dẫn nguồn. Không thay bả, keo dán hoặc tự đồng nhất với lót tăng bám.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "images": [
+        {
+          "path": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
+          "alt": "Thiết kế bao bì REVOX — Chất xử lý nền da nứt",
+          "caption": "Bao bì minh họa — Chất xử lý nền da nứt",
+          "kind": "mockup"
+        },
+        {
+          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-02-cong-dung.svg",
+          "alt": "Công dụng — Chất xử lý nền da nứt",
+          "caption": "Công dụng — Chất xử lý nền da nứt",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-03-be-mat.svg",
+          "alt": "Bề mặt phù hợp — Chất xử lý nền da nứt",
+          "caption": "Bề mặt phù hợp — Chất xử lý nền da nứt",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-04-cach-dung.svg",
+          "alt": "Cách dùng tham khảo — Chất xử lý nền da nứt",
+          "caption": "Cách dùng tham khảo — Chất xử lý nền da nứt",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1708d-xu-ly-nen-da-nut-05-luu-y.svg",
+          "alt": "Lưu ý trước khi dùng — Chất xử lý nền da nứt",
+          "caption": "Lưu ý trước khi dùng — Chất xử lý nền da nứt",
+          "kind": "information"
+        }
+      ]
+    },
+    {
+      "id": "aoyate-1201d_1252d_kem_bo_sung_mau",
+      "name": "Kem bổ sung màu da",
+      "code": "1201D–1252D",
+      "path": "san-pham/aoyate/1201d-1252d-kem-bo-sung-mau.html",
+      "image": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
+      "intro": "Kem bổ sung màu bề mặt cho vùng da trơn bạc màu hoặc mòn màu. Có nhiều lựa chọn màu theo trang bán, cần phối phù hợp màu và độ bóng của đồ da.",
+      "industries": [
+        "auto",
+        "other"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "color"
+      ],
+      "hold": false,
+      "note": "Thông số nguồn loại trừ da bóng patent, nubuck và da mặt lông. Kem bổ sung màu không thay bả trám hoặc keo dán.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "images": [
+        {
+          "path": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
+          "alt": "Thiết kế bao bì REVOX — Kem bổ sung màu da",
+          "caption": "Bao bì minh họa — Kem bổ sung màu da",
+          "kind": "mockup"
+        },
+        {
+          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-02-cong-dung.svg",
+          "alt": "Công dụng — Kem bổ sung màu da",
+          "caption": "Công dụng — Kem bổ sung màu da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-03-be-mat.svg",
+          "alt": "Bề mặt phù hợp — Kem bổ sung màu da",
+          "caption": "Bề mặt phù hợp — Kem bổ sung màu da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-04-cach-dung.svg",
+          "alt": "Cách dùng tham khảo — Kem bổ sung màu da",
+          "caption": "Cách dùng tham khảo — Kem bổ sung màu da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/1201d-1252d-kem-bo-sung-mau-05-luu-y.svg",
+          "alt": "Lưu ý trước khi dùng — Kem bổ sung màu da",
+          "caption": "Lưu ý trước khi dùng — Kem bổ sung màu da",
+          "kind": "information"
+        }
+      ]
+    },
+    {
+      "id": "aoyate-809g_keo_mem_dan_da",
+      "name": "Keo mềm dán sửa da",
+      "code": "809G",
+      "path": "san-pham/aoyate/809g-keo-mem-dan-da.html",
+      "image": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
+      "intro": "Keo dùng dán vùng da trơn rách, nứt hoặc bong mép trước các công đoạn sửa và hoàn thiện màu.",
+      "industries": [
+        "auto",
+        "other"
+      ],
+      "surfaces": [
+        "leather"
+      ],
+      "functions": [
+        "repair"
+      ],
+      "hold": false,
+      "note": "Không phải keo dán trần xe. Lỗ hoặc vùng rách chịu lực cần đánh giá vật liệu gia cố; không tự gộp với keo 1225D.",
+      "variants": [],
+      "imageKind": "mockup",
+      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
+      "images": [
+        {
+          "path": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
+          "alt": "Thiết kế bao bì REVOX — Keo mềm dán sửa da",
+          "caption": "Bao bì minh họa — Keo mềm dán sửa da",
+          "kind": "mockup"
+        },
+        {
+          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-02-cong-dung.svg",
+          "alt": "Công dụng — Keo mềm dán sửa da",
+          "caption": "Công dụng — Keo mềm dán sửa da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-03-be-mat.svg",
+          "alt": "Bề mặt phù hợp — Keo mềm dán sửa da",
+          "caption": "Bề mặt phù hợp — Keo mềm dán sửa da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-04-cach-dung.svg",
+          "alt": "Cách dùng tham khảo — Keo mềm dán sửa da",
+          "caption": "Cách dùng tham khảo — Keo mềm dán sửa da",
+          "kind": "information"
+        },
+        {
+          "path": "images/products/revox-packaging/809g-keo-mem-dan-da-05-luu-y.svg",
+          "alt": "Lưu ý trước khi dùng — Keo mềm dán sửa da",
+          "caption": "Lưu ý trước khi dùng — Keo mềm dán sửa da",
+          "kind": "information"
+        }
       ]
     },
     {
@@ -1112,249 +1389,6 @@
           "path": "images/products/revox-packaging/revox-dl-1-05-luu-y.svg",
           "alt": "Lưu ý trước khi dùng — Sơn da REVOX DL-1",
           "caption": "Lưu ý trước khi dùng — Sơn da REVOX DL-1",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "path": "san-pham/son-nhua/lpom.html",
-      "name": "Sơn lót POM / PA6",
-      "image": "images/products/revox-packaging/revox-lpom.png",
-      "id": "revox-lpom",
-      "code": "LPOM",
-      "intro": "Dành cho hệ sơn nhựa nội thất REVOX; chọn đúng bề mặt và vật liệu tương thích.",
-      "industries": [
-        "auto"
-      ],
-      "surfaces": [
-        "plastic"
-      ],
-      "functions": [
-        "primer"
-      ],
-      "hold": false,
-      "note": "Không mặc định dùng cho sơn da gốc nước.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-lpom.png",
-          "alt": "Thiết kế bao bì REVOX — Sơn lót POM / PA6",
-          "caption": "Bao bì minh họa — Sơn lót POM / PA6",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpom-02-cong-dung.svg",
-          "alt": "Công dụng — Sơn lót POM / PA6",
-          "caption": "Công dụng — Sơn lót POM / PA6",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpom-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Sơn lót POM / PA6",
-          "caption": "Bề mặt phù hợp — Sơn lót POM / PA6",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpom-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Sơn lót POM / PA6",
-          "caption": "Cách dùng tham khảo — Sơn lót POM / PA6",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpom-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Sơn lót POM / PA6",
-          "caption": "Lưu ý trước khi dùng — Sơn lót POM / PA6",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "path": "san-pham/son-nhua/lpp.html",
-      "name": "Sơn lót PP",
-      "image": "images/products/revox-packaging/revox-lpp.png",
-      "id": "revox-lpp",
-      "code": "LPP",
-      "intro": "Dành cho hệ sơn nhựa nội thất REVOX; chọn đúng bề mặt và vật liệu tương thích.",
-      "industries": [
-        "auto"
-      ],
-      "surfaces": [
-        "plastic"
-      ],
-      "functions": [
-        "primer"
-      ],
-      "hold": false,
-      "note": "Không mặc định dùng cho sơn da gốc nước.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-lpp.png",
-          "alt": "Thiết kế bao bì REVOX — Sơn lót PP",
-          "caption": "Bao bì minh họa — Sơn lót PP",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpp-02-cong-dung.svg",
-          "alt": "Công dụng — Sơn lót PP",
-          "caption": "Công dụng — Sơn lót PP",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpp-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Sơn lót PP",
-          "caption": "Bề mặt phù hợp — Sơn lót PP",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpp-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Sơn lót PP",
-          "caption": "Cách dùng tham khảo — Sơn lót PP",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-lpp-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Sơn lót PP",
-          "caption": "Lưu ý trước khi dùng — Sơn lót PP",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "revox-son-ni",
-      "code": "Đang cập nhật",
-      "name": "Sơn nỉ nội thất REVOX",
-      "path": "san-pham/son-ni/den.html",
-      "image": "images/products/revox-packaging/revox-son-ni.png",
-      "intro": "Dòng sản phẩm cho nỉ nội thất. Thông tin kỹ thuật đang cập nhật; không đồng nhất với màu da lộn.",
-      "industries": [
-        "auto"
-      ],
-      "surfaces": [
-        "fabric"
-      ],
-      "functions": [
-        "color"
-      ],
-      "hold": false,
-      "note": "Xác nhận độ bám và độ bóng trên mẫu thực tế trước thi công.",
-      "variants": [
-        {
-          "path": "san-pham/son-ni/den.html",
-          "name": "Sơn nỉ đen",
-          "image": "images/products/revox-packaging/revox-son-ni.png"
-        },
-        {
-          "path": "san-pham/son-ni/trang.html",
-          "name": "Sơn nỉ trắng",
-          "image": "images/products/revox-packaging/revox-son-ni.png"
-        },
-        {
-          "path": "san-pham/son-ni/xanh-duong.html",
-          "name": "Sơn nỉ xanh dương",
-          "image": "images/products/revox-packaging/revox-son-ni.png"
-        },
-        {
-          "path": "san-pham/son-ni/do.html",
-          "name": "Sơn nỉ đỏ",
-          "image": "images/products/revox-packaging/revox-son-ni.png"
-        },
-        {
-          "path": "san-pham/son-ni/vang.html",
-          "name": "Sơn nỉ vàng",
-          "image": "images/products/revox-packaging/revox-son-ni.png"
-        }
-      ],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-son-ni.png",
-          "alt": "Thiết kế bao bì REVOX — Sơn nỉ nội thất REVOX",
-          "caption": "Bao bì minh họa — Sơn nỉ nội thất REVOX",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-son-ni-02-cong-dung.svg",
-          "alt": "Công dụng — Sơn nỉ nội thất REVOX",
-          "caption": "Công dụng — Sơn nỉ nội thất REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-son-ni-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Sơn nỉ nội thất REVOX",
-          "caption": "Bề mặt phù hợp — Sơn nỉ nội thất REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-son-ni-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Sơn nỉ nội thất REVOX",
-          "caption": "Cách dùng tham khảo — Sơn nỉ nội thất REVOX",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/revox-son-ni-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Sơn nỉ nội thất REVOX",
-          "caption": "Lưu ý trước khi dùng — Sơn nỉ nội thất REVOX",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-1307a_son_phuc_hoi_doi_mau_goc_nuoc",
-      "name": "Sơn phục hồi và đổi màu da gốc nước",
-      "code": "1307A",
-      "path": "san-pham/aoyate/1307a-son-phuc-hoi-da.html",
-      "image": "images/products/revox-packaging/revox-1307a-son-phuc-hoi-da.png",
-      "intro": "Dòng màu cho công việc bổ sung màu, phục hồi và đổi màu da trơn. Dùng cho ghế ô tô và đồ da phù hợp sau bước chuẩn bị bề mặt.",
-      "industries": [
-        "auto",
-        "other"
-      ],
-      "surfaces": [
-        "leather"
-      ],
-      "functions": [
-        "color"
-      ],
-      "hold": false,
-      "note": "Chưa xác nhận dùng trên nỉ, Alcantara hoặc nhựa. Catalog dùng 1307A cho màu nâu; trang bán dùng mã này cho nhiều màu, cần chốt mã từng màu.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-1307a-son-phuc-hoi-da.png",
-          "alt": "Thiết kế bao bì REVOX — Sơn phục hồi và đổi màu da gốc nước",
-          "caption": "Bao bì minh họa — Sơn phục hồi và đổi màu da gốc nước",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/1307a-son-phuc-hoi-da-02-cong-dung.svg",
-          "alt": "Công dụng — Sơn phục hồi và đổi màu da gốc nước",
-          "caption": "Công dụng — Sơn phục hồi và đổi màu da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1307a-son-phuc-hoi-da-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Sơn phục hồi và đổi màu da gốc nước",
-          "caption": "Bề mặt phù hợp — Sơn phục hồi và đổi màu da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1307a-son-phuc-hoi-da-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Sơn phục hồi và đổi màu da gốc nước",
-          "caption": "Cách dùng tham khảo — Sơn phục hồi và đổi màu da gốc nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/1307a-son-phuc-hoi-da-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Sơn phục hồi và đổi màu da gốc nước",
-          "caption": "Lưu ý trước khi dùng — Sơn phục hồi và đổi màu da gốc nước",
           "kind": "information"
         }
       ]
@@ -2113,56 +2147,6 @@
           "path": "images/products/revox-packaging/509g-co-dinh-goc-dau-05-luu-y.svg",
           "alt": "Lưu ý trước khi dùng — Chất cố định màu gốc dầu",
           "caption": "Lưu ý trước khi dùng — Chất cố định màu gốc dầu",
-          "kind": "information"
-        }
-      ]
-    },
-    {
-      "id": "aoyate-2008d_lien_ket_cheo_goc_nuoc",
-      "name": "Chất liên kết ngang hệ nước",
-      "code": "2008D",
-      "path": "san-pham/aoyate/2008d-lien-ket-cheo.html",
-      "image": "images/products/revox-packaging/revox-2008d-lien-ket-cheo.png",
-      "intro": "Phụ gia phối trong hệ hoàn thiện da gốc nước phù hợp. Dành cho kỹ thuật viên đã xác nhận công thức và điều kiện sử dụng sau pha.",
-      "industries": [],
-      "surfaces": [],
-      "functions": [
-        "thinner"
-      ],
-      "hold": true,
-      "note": "Không dùng trực tiếp như lớp dưỡng da; không nhầm với A+B tạo khuôn vân. Chưa chốt cơ sở tính tỷ lệ và thời gian dùng hỗn hợp.",
-      "variants": [],
-      "imageKind": "mockup",
-      "imageNote": "Ảnh thiết kế bao bì REVOX minh họa",
-      "images": [
-        {
-          "path": "images/products/revox-packaging/revox-2008d-lien-ket-cheo.png",
-          "alt": "Thiết kế bao bì REVOX — Chất liên kết ngang hệ nước",
-          "caption": "Bao bì minh họa — Chất liên kết ngang hệ nước",
-          "kind": "mockup"
-        },
-        {
-          "path": "images/products/revox-packaging/2008d-lien-ket-cheo-02-cong-dung.svg",
-          "alt": "Công dụng — Chất liên kết ngang hệ nước",
-          "caption": "Công dụng — Chất liên kết ngang hệ nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2008d-lien-ket-cheo-03-be-mat.svg",
-          "alt": "Bề mặt phù hợp — Chất liên kết ngang hệ nước",
-          "caption": "Bề mặt phù hợp — Chất liên kết ngang hệ nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2008d-lien-ket-cheo-04-cach-dung.svg",
-          "alt": "Cách dùng tham khảo — Chất liên kết ngang hệ nước",
-          "caption": "Cách dùng tham khảo — Chất liên kết ngang hệ nước",
-          "kind": "information"
-        },
-        {
-          "path": "images/products/revox-packaging/2008d-lien-ket-cheo-05-luu-y.svg",
-          "alt": "Lưu ý trước khi dùng — Chất liên kết ngang hệ nước",
-          "caption": "Lưu ý trước khi dùng — Chất liên kết ngang hệ nước",
           "kind": "information"
         }
       ]

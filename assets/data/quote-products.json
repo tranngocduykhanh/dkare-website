@@ -1,71 +1,11 @@
 {
   "products": [
     {
-      "id": "aoyate-1230d_803d_ba_sua_da_tong_hop",
-      "name": "Bả sửa da và phục hồi vân",
-      "code": "1230D / 803D",
-      "path": "san-pham/aoyate/1230d-ba-sua-da.html",
-      "image": "images/products/revox-packaging/revox-1230d-ba-sua-da.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-2009d_bo_tao_khuon_van_da",
-      "name": "Bộ A+B tạo khuôn vân da",
-      "code": "2009D",
-      "path": "san-pham/aoyate/2009d-bo-tao-khuon-van-da.html",
-      "image": "images/products/revox-packaging/revox-2009d-bo-tao-khuon-van-da.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-04_bo_phuc_hoi_noi_that",
-      "name": "Bộ phục hồi da nội thất ô tô",
-      "code": "04",
-      "path": "san-pham/aoyate/04-bo-phuc-hoi-noi-that.html",
-      "image": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-1209d_co_dinh_goc_nuoc",
-      "name": "Chất cố định màu gốc nước 1209D",
-      "code": "1209D",
-      "path": "san-pham/aoyate/1209d-co-dinh-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-1209d-co-dinh-goc-nuoc.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-705k_co_dinh_mau_goc_nuoc",
-      "name": "Chất cố định màu gốc nước 705K",
-      "code": "705K",
-      "path": "san-pham/aoyate/705k-co-dinh-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
       "id": "aoyate-403d_lam_sach_nhe",
-      "name": "Chất làm sạch nhẹ cho da",
+      "name": "Dung dịch làm sạch da dịu nhẹ",
       "code": "403D",
       "path": "san-pham/aoyate/403d-lam-sach-nhe.html",
-      "image": "images/products/revox-packaging/revox-403d-lam-sach-nhe.png",
+      "image": "images/products/catalogue-20261103/01-0.svg",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -74,10 +14,82 @@
     },
     {
       "id": "aoyate-412d_lam_sach_trung_binh_manh",
-      "name": "Chất làm sạch trung bình–mạnh",
+      "name": "Dung dịch làm sạch da chuyên sâu",
       "code": "412D",
       "path": "san-pham/aoyate/412d-lam-sach-trung-binh-manh.html",
-      "image": "images/products/revox-packaging/revox-412d-lam-sach-trung-binh-manh.png",
+      "image": "images/products/catalogue-20261103/01-1.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-01-2",
+      "name": "Dung dịch xử lý da trước sơn",
+      "code": "402D",
+      "path": "san-pham/son-da/leather-prep.html",
+      "image": "images/products/catalogue-20261103/01-2.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-02-2",
+      "name": "Keo dán sửa chữa da",
+      "code": "1225D",
+      "path": "san-pham/son-da/leather-repair-adhesive.html",
+      "image": "images/products/catalogue-20261103/02-2.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-1230d_803d_ba_sua_da_tong_hop",
+      "name": "Kem bả mềm sửa vết nứt da",
+      "code": "1230D",
+      "path": "san-pham/aoyate/1230d-ba-sua-da.html",
+      "image": "images/products/catalogue-20261103/02-3.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-2009d_bo_tao_khuon_van_da",
+      "name": "Chất sao chép vân da A+B",
+      "code": "2009D A+B",
+      "path": "san-pham/aoyate/2009d-bo-tao-khuon-van-da.html",
+      "image": "images/products/catalogue-20261103/12-5.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-03-1",
+      "name": "Lớp lót tăng bám cho da",
+      "code": "1608D",
+      "path": "san-pham/son-da/leather-adhesion-coat.html",
+      "image": "images/products/catalogue-20261103/03-1.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-1307a_son_phuc_hoi_doi_mau_goc_nuoc",
+      "name": "Sơn màu phục hồi da",
+      "code": "1302A/1303A/1305A/1306A/1307A/1308A/1309A/1310A",
+      "path": "san-pham/aoyate/1307a-son-phuc-hoi-da.html",
+      "image": "images/products/catalogue-20261103/03-0.webp",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -86,10 +98,10 @@
     },
     {
       "id": "aoyate-806d_dung_dich_pha_loang",
-      "name": "Chất pha loãng sơn da gốc nước",
+      "name": "Chất pha loãng sơn gốc nước",
       "code": "806D",
       "path": "san-pham/aoyate/806d-pha-loang-goc-nuoc.html",
-      "image": "images/products/revox-packaging/revox-806d-pha-loang-goc-nuoc.png",
+      "image": "images/products/catalogue-20261103/03-3.webp",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -97,11 +109,11 @@
       "price_info": null
     },
     {
-      "id": "aoyate-1708d_xu_ly_nen_da_nut",
-      "name": "Chất xử lý nền da nứt",
-      "code": "1708D",
-      "path": "san-pham/aoyate/1708d-xu-ly-nen-da-nut.html",
-      "image": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
+      "id": "revox-catalogue-03-2",
+      "name": "Chất tạo màng liên kết màu",
+      "code": "908D",
+      "path": "san-pham/son-da/film-forming-binder.html",
+      "image": "images/products/catalogue-20261103/03-2.webp",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -109,35 +121,11 @@
       "price_info": null
     },
     {
-      "id": "revox-fvn",
-      "name": "Dung môi pha sơn REVOX",
-      "code": "FVN",
-      "path": "san-pham/son-nhua/fvn.html",
-      "image": "images/products/revox-packaging/revox-fvn.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [
-        "15 kg"
-      ],
-      "price_info": {
-        "status": "temporary",
-        "unit_price_vnd_per_kg": 150000,
-        "packages": [
-          {
-            "size": "15 kg",
-            "mass_kg": 15,
-            "price_vnd": 2250000
-          }
-        ]
-      }
-    },
-    {
-      "id": "aoyate-1201d_1252d_kem_bo_sung_mau",
-      "name": "Kem bổ sung màu da",
-      "code": "1201D–1252D",
-      "path": "san-pham/aoyate/1201d-1252d-kem-bo-sung-mau.html",
-      "image": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
+      "id": "revox-catalogue-03-5",
+      "name": "Chất làm mờ sơn gốc nước",
+      "code": "1218D",
+      "path": "san-pham/son-da/water-based-matting-agent.html",
+      "image": "images/products/catalogue-20261103/03-5.webp",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -145,11 +133,71 @@
       "price_info": null
     },
     {
-      "id": "aoyate-809g_keo_mem_dan_da",
-      "name": "Keo mềm dán sửa da",
-      "code": "809G",
-      "path": "san-pham/aoyate/809g-keo-mem-dan-da.html",
-      "image": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
+      "id": "aoyate-2008d_lien_ket_cheo_goc_nuoc",
+      "name": "Chất liên kết ngang cho sơn da",
+      "code": "2008D",
+      "path": "san-pham/aoyate/2008d-lien-ket-cheo.html",
+      "image": "images/products/catalogue-20261103/03-4.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-12-0",
+      "name": "Lớp phủ hoàn thiện da",
+      "code": "1208D-2",
+      "path": "san-pham/son-da/leather-finish.html",
+      "image": "images/products/catalogue-20261103/12-0.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-1209d_co_dinh_goc_nuoc",
+      "name": "Chất cố định màu da",
+      "code": "1209D",
+      "path": "san-pham/aoyate/1209d-co-dinh-goc-nuoc.html",
+      "image": "images/products/catalogue-20261103/12-1.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-04-4",
+      "name": "Dung dịch chăm sóc da",
+      "code": "305D",
+      "path": "san-pham/son-da/leather-care-lotion.html",
+      "image": "images/products/catalogue-20261103/04-4.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-12-4",
+      "name": "Kem chăm sóc da",
+      "code": "801D",
+      "path": "san-pham/son-da/leather-care-cream.html",
+      "image": "images/products/catalogue-20261103/12-4.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-catalogue-02-1",
+      "name": "Dung dịch làm mềm da",
+      "code": "501D",
+      "path": "san-pham/son-da/leather-softener.html",
+      "image": "images/products/catalogue-20261103/02-1.webp",
       "quote_available": true,
       "variants": [],
       "colors": [],
@@ -158,10 +206,10 @@
     },
     {
       "id": "revox-dn-1",
-      "name": "Sơn nhựa nội thất ô tô REVOX VPL",
+      "name": "Sơn nhựa nội thất VPL",
       "code": "VPL",
       "path": "san-pham/son-nhua/vpl.html",
-      "image": "images/products/revox-packaging/revox-vpl-4kg.png",
+      "image": "images/products/catalogue-20261103/plastic-vpl.webp",
       "quote_available": true,
       "variants": [],
       "colors": [
@@ -476,6 +524,150 @@
       }
     },
     {
+      "id": "revox-catalogue-plastic-tpl",
+      "name": "Sơn nhựa nội thất TPL",
+      "code": "TPL",
+      "path": "san-pham/son-nhua/tpl.html",
+      "image": "images/products/catalogue-20261103/plastic-tpl.webp",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-lpp",
+      "name": "Sơn lót cho nhựa PP",
+      "code": "LPP",
+      "path": "san-pham/son-nhua/lpp.html",
+      "image": "images/products/catalogue-20261103/plastic-lpp.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [
+        "4 kg"
+      ],
+      "price_info": {
+        "status": "temporary",
+        "unit_price_vnd_per_kg": 630000,
+        "packages": [
+          {
+            "size": "4 kg",
+            "mass_kg": 4,
+            "price_vnd": 2520000
+          }
+        ]
+      }
+    },
+    {
+      "id": "revox-lpom",
+      "name": "Sơn lót cho nhựa POM và PA6",
+      "code": "LPOM",
+      "path": "san-pham/son-nhua/lpom.html",
+      "image": "images/products/catalogue-20261103/plastic-lpom.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "revox-fvn",
+      "name": "Dung môi pha sơn nhựa",
+      "code": "FVN",
+      "path": "san-pham/son-nhua/fvn.html",
+      "image": "images/products/catalogue-20261103/plastic-fvn.svg",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [
+        "15 kg"
+      ],
+      "price_info": {
+        "status": "temporary",
+        "unit_price_vnd_per_kg": 150000,
+        "packages": [
+          {
+            "size": "15 kg",
+            "mass_kg": 15,
+            "price_vnd": 2250000
+          }
+        ]
+      }
+    },
+    {
+      "id": "revox-son-ni",
+      "name": "Sơn nỉ nội thất ô tô",
+      "code": "Đang cập nhật",
+      "path": "san-pham/son-ni/den.html",
+      "image": "images/products/catalogue-20261103/08-1.webp",
+      "quote_available": false,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-04_bo_phuc_hoi_noi_that",
+      "name": "Bộ phục hồi da nội thất ô tô",
+      "code": "04",
+      "path": "san-pham/aoyate/04-bo-phuc-hoi-noi-that.html",
+      "image": "images/products/revox-packaging/revox-04-bo-phuc-hoi-noi-that.png",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-705k_co_dinh_mau_goc_nuoc",
+      "name": "Chất cố định màu gốc nước 705K",
+      "code": "705K",
+      "path": "san-pham/aoyate/705k-co-dinh-goc-nuoc.html",
+      "image": "images/products/revox-packaging/revox-705k-co-dinh-goc-nuoc.png",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-1708d_xu_ly_nen_da_nut",
+      "name": "Chất xử lý nền da nứt",
+      "code": "1708D",
+      "path": "san-pham/aoyate/1708d-xu-ly-nen-da-nut.html",
+      "image": "images/products/revox-packaging/revox-1708d-xu-ly-nen-da-nut.png",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-1201d_1252d_kem_bo_sung_mau",
+      "name": "Kem bổ sung màu da",
+      "code": "1201D–1252D",
+      "path": "san-pham/aoyate/1201d-1252d-kem-bo-sung-mau.html",
+      "image": "images/products/revox-packaging/revox-1201d-1252d-kem-bo-sung-mau.png",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
+      "id": "aoyate-809g_keo_mem_dan_da",
+      "name": "Keo mềm dán sửa da",
+      "code": "809G",
+      "path": "san-pham/aoyate/809g-keo-mem-dan-da.html",
+      "image": "images/products/revox-packaging/revox-809g-keo-mem-dan-da.png",
+      "quote_available": true,
+      "variants": [],
+      "colors": [],
+      "sizes": [],
+      "price_info": null
+    },
+    {
       "id": "revox-dl-1",
       "name": "Sơn da REVOX DL-1",
       "code": "DL-1",
@@ -564,87 +756,6 @@
           "name": "Sơn da Tím đỏ · 1 lít"
         }
       ],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "revox-lpom",
-      "name": "Sơn lót POM / PA6",
-      "code": "LPOM",
-      "path": "san-pham/son-nhua/lpom.html",
-      "image": "images/products/revox-packaging/revox-lpom.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "revox-lpp",
-      "name": "Sơn lót PP",
-      "code": "LPP",
-      "path": "san-pham/son-nhua/lpp.html",
-      "image": "images/products/revox-packaging/revox-lpp.png",
-      "quote_available": true,
-      "variants": [],
-      "colors": [],
-      "sizes": [
-        "4 kg"
-      ],
-      "price_info": {
-        "status": "temporary",
-        "unit_price_vnd_per_kg": 630000,
-        "packages": [
-          {
-            "size": "4 kg",
-            "mass_kg": 4,
-            "price_vnd": 2520000
-          }
-        ]
-      }
-    },
-    {
-      "id": "revox-son-ni",
-      "name": "Sơn nỉ nội thất REVOX",
-      "code": "Đang cập nhật",
-      "path": "san-pham/son-ni/den.html",
-      "image": "images/products/revox-packaging/revox-son-ni.png",
-      "quote_available": false,
-      "variants": [
-        {
-          "id": "san-pham/son-ni/den.html",
-          "name": "Sơn nỉ đen"
-        },
-        {
-          "id": "san-pham/son-ni/trang.html",
-          "name": "Sơn nỉ trắng"
-        },
-        {
-          "id": "san-pham/son-ni/xanh-duong.html",
-          "name": "Sơn nỉ xanh dương"
-        },
-        {
-          "id": "san-pham/son-ni/do.html",
-          "name": "Sơn nỉ đỏ"
-        },
-        {
-          "id": "san-pham/son-ni/vang.html",
-          "name": "Sơn nỉ vàng"
-        }
-      ],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-1307a_son_phuc_hoi_doi_mau_goc_nuoc",
-      "name": "Sơn phục hồi và đổi màu da gốc nước",
-      "code": "1307A",
-      "path": "san-pham/aoyate/1307a-son-phuc-hoi-da.html",
-      "image": "images/products/revox-packaging/revox-1307a-son-phuc-hoi-da.png",
-      "quote_available": true,
-      "variants": [],
       "colors": [],
       "sizes": [],
       "price_info": null
@@ -811,18 +922,6 @@
       "code": "509G / ảnh 705K",
       "path": "san-pham/aoyate/509g-co-dinh-goc-dau.html",
       "image": "images/products/revox-packaging/revox-509g-co-dinh-goc-dau.png",
-      "quote_available": false,
-      "variants": [],
-      "colors": [],
-      "sizes": [],
-      "price_info": null
-    },
-    {
-      "id": "aoyate-2008d_lien_ket_cheo_goc_nuoc",
-      "name": "Chất liên kết ngang hệ nước",
-      "code": "2008D",
-      "path": "san-pham/aoyate/2008d-lien-ket-cheo.html",
-      "image": "images/products/revox-packaging/revox-2008d-lien-ket-cheo.png",
       "quote_available": false,
       "variants": [],
       "colors": [],

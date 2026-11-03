@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "revox-sales-kit",
+      "title": "Bộ sales kit REVOX",
+      "category": "tai-lieu",
+      "description": "Catalogue, bảng giá tạm, bảng màu, quy trình, hồ sơ sản phẩm và biểu mẫu báo giá/đặt hàng.",
+      "status": "Bản cập nhật 03/11/2026",
+      "type": "HTML",
+      "url": "sales-kit.html",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Catalogue-Son-nhua-va-son-da.jpg",
+      "bytes": 15442332
+    },
+    {
       "id": "revox-vpl-bang-mau-48-mau-3-trang",
       "title": "Bảng màu VPL · 48 màu",
       "category": "bang-mau",
@@ -38,15 +49,15 @@
     },
     {
       "id": "revox-catalogue-son-nhua-va-son-da",
-      "title": "Catalogue sơn nhựa và sơn da REVOX",
+      "title": "Catalogue REVOX · Da, nhựa và nỉ",
       "category": "tai-lieu",
-      "description": "13 dòng sản phẩm kèm hình ảnh, công dụng và bảng màu VPL 48 màu.",
-      "status": "Tài liệu REVOX",
+      "description": "32 trang gồm 23 sản phẩm riêng, hình bao bì mới và quy trình theo hệ da, nhựa, nỉ.",
+      "status": "Bản cập nhật 03/11/2026",
       "type": "PDF",
       "url": "documents/thu-vien/pdf/REVOX-Catalogue-Son-nhua-va-son-da.pdf",
       "preview": "documents/thu-vien/xem-truoc/REVOX-Catalogue-Son-nhua-va-son-da.jpg",
-      "bytes": 6765741,
-      "pages": 22
+      "bytes": 5802200,
+      "pages": 32
     },
     {
       "id": "revox-quy-trinh-son-nhua-noi-that-oto",

@@ -9,13 +9,14 @@
     { file: 'san-pham.html', label: 'Sản phẩm', match: ['/san-pham', 'san-pham.html'] },
     { file: 'giai-phap.html', label: 'Giải pháp', match: ['giai-phap.html', 'gia-cong-son.html', 'phan-phoi-vat-tu.html', 'dao-tao.html', 'doi-mau.html', 'danh-cho-gara.html', 'danh-cho-detailing.html'] },
     { file: 'du-an.html', label: 'Dự án', match: ['du-an.html'] },
-    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html'] }
+    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html', 'sales-kit.html'] }
   ];
   const activeFor = item => {
     const path = location.pathname.toLowerCase();
     return item.match.some(part => path.includes(part));
   };
   const groups = {
+    'blog.html': [['Kiến thức & tài liệu', [['Bài viết','blog.html'],['Thư viện','thu-vien.html'],['Bộ sales kit REVOX','sales-kit.html']]]],
     'san-pham.html': [
       ['Sơn nội thất', [['Sơn nhựa nội thất ô tô','san-pham.html#tab-nhua'],['Sơn da nội thất ô tô','san-pham.html#tab-da'],['Sơn nỉ nội thất ô tô','san-pham.html#tab-ni']]],
       ['Sơn hiệu ứng & vật tư', [['Sơn bạc hiệu ứng Chrome','san-pham.html#son-chrome'],['Keo dán bọc nội thất','san-pham.html#keo-dan'],['Bả Matit tạo vân da','san-pham.html#matit'],['Sơn lót','san-pham.html#son-lot'],['Sơn phủ','san-pham.html#son-phu'],['Chất tạo cảm giác da','san-pham.html#cam-giac-da']]]
@@ -121,11 +122,15 @@
 
   function addFooterLinks() {
     const footer = document.querySelector('footer');
+    if (footer && !footer.querySelector('a[data-sales-kit-link]')) {
+      const knowledge = [...footer.querySelectorAll('a')].find(a => a.getAttribute('href')?.endsWith('blog.html'));
+      if (knowledge) { const link = document.createElement('a'); link.href = href('sales-kit.html'); link.textContent = 'Bộ sales kit REVOX'; link.dataset.salesKitLink = ''; knowledge.after(link); }
+    }
     if (!footer || footer.classList.contains('dk-sticky-footer') || footer.querySelector('.dk-footer-links')) return;
     const nav = document.createElement('nav');
     nav.className = 'dk-footer-links';
     nav.setAttribute('aria-label', 'Hỗ trợ và thông tin');
-    [['du-an.html', 'Dự án'], ['blog.html', 'Kiến thức'], ['tai-lieu.html', 'Tài liệu'], ['bao-hanh.html', 'Bảo hành'], ['doi-tra.html', 'Đổi trả'], ['chinh-sach-bao-mat.html', 'Bảo mật']].forEach(([url, label]) => {
+    [['du-an.html', 'Dự án'], ['blog.html', 'Kiến thức'], ['tai-lieu.html', 'Tài liệu'], ['sales-kit.html', 'Sales kit'], ['bao-hanh.html', 'Bảo hành'], ['doi-tra.html', 'Đổi trả'], ['chinh-sach-bao-mat.html', 'Bảo mật']].forEach(([url, label]) => {
       const link = document.createElement('a');
       link.href = href(url);
       link.textContent = label;
@@ -156,7 +161,7 @@
       document.addEventListener('click', event => {if(!group.contains(event.target)) open(false);});
     });
     setupMenu();
-    const quoteScript=document.createElement('script');quoteScript.src=href('assets/quote.js?v=20261102-cart');document.body.append(quoteScript);
+    const quoteScript=document.createElement('script');quoteScript.src=href('assets/quote.js?v=20261103-catalogue');document.body.append(quoteScript);
     setupProductSearch();
     setupForms();
     addFooterLinks();
