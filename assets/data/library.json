@@ -1,6 +1,50 @@
 {
   "items": [
     {
+      "id": "knowledge-tong-quan-nganh",
+      "title": "Tổng quan ngành · Đọc nhanh",
+      "category": "tai-lieu",
+      "description": "Nhập môn vật liệu, sản phẩm và công việc phục hồi nội thất ô tô.",
+      "status": "Cập nhật 03/11/2026",
+      "type": "HTML",
+      "url": "tong-quan-nganh.html",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.jpg",
+      "bytes": 6428
+    },
+    {
+      "id": "knowledge-ho-so-nang-luc",
+      "title": "Hồ sơ giới thiệu năng lực REVOX",
+      "category": "tai-lieu",
+      "description": "Phạm vi hoạt động, hệ sản phẩm và các hồ sơ hình ảnh hiện có.",
+      "status": "Cập nhật 03/11/2026",
+      "type": "HTML",
+      "url": "ho-so-nang-luc.html",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.jpg",
+      "bytes": 7826
+    },
+    {
+      "id": "knowledge-ho-so-dau-tu",
+      "title": "Chuẩn bị hồ sơ đầu tư và hợp tác",
+      "category": "tai-lieu",
+      "description": "Khung thông tin cần tập hợp trước trao đổi; không công bố dữ liệu tài chính nội bộ.",
+      "status": "Cập nhật 03/11/2026",
+      "type": "HTML",
+      "url": "ho-so-dau-tu.html",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.jpg",
+      "bytes": 6920
+    },
+    {
+      "id": "knowledge-cam-nang-garage",
+      "title": "Cẩm nang garage · Tiếp nhận đến bàn giao",
+      "category": "tai-lieu",
+      "description": "9 phần tổ chức công việc, kèm mẫu tiếp nhận, kiểm tra bàn giao và hồ sơ dự án.",
+      "status": "Cập nhật 03/11/2026",
+      "type": "HTML",
+      "url": "cam-nang-garage.html",
+      "preview": "documents/thu-vien/xem-truoc/REVOX-Tong-quan-nganh-son-noi-that-oto-viet-lai.jpg",
+      "bytes": 9672
+    },
+    {
       "id": "revox-sales-kit",
       "title": "Bộ sales kit REVOX",
       "category": "tai-lieu",

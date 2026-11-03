@@ -9,14 +9,14 @@
     { file: 'san-pham.html', label: 'Sản phẩm', match: ['/san-pham', 'san-pham.html'] },
     { file: 'giai-phap.html', label: 'Giải pháp', match: ['giai-phap.html', 'gia-cong-son.html', 'phan-phoi-vat-tu.html', 'dao-tao.html', 'doi-mau.html', 'danh-cho-gara.html', 'danh-cho-detailing.html'] },
     { file: 'du-an.html', label: 'Dự án', match: ['du-an.html'] },
-    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html', 'sales-kit.html'] }
+    { file: 'blog.html', label: 'Kiến thức', match: ['blog.html', '/bai-viet/', 'thu-vien.html', 'sales-kit.html', 'tong-quan-nganh.html', 'ho-so-nang-luc.html', 'ho-so-dau-tu.html', 'cam-nang-garage.html'] }
   ];
   const activeFor = item => {
     const path = location.pathname.toLowerCase();
     return item.match.some(part => path.includes(part));
   };
   const groups = {
-    'blog.html': [['Kiến thức & tài liệu', [['Bài viết','blog.html'],['Thư viện','thu-vien.html'],['Bộ sales kit REVOX','sales-kit.html']]]],
+    'blog.html': [['Tìm hiểu & triển khai', [['Tổng quan ngành','tong-quan-nganh.html'],['Hồ sơ năng lực','ho-so-nang-luc.html'],['Hồ sơ đầu tư & hợp tác','ho-so-dau-tu.html'],['Cẩm nang garage','cam-nang-garage.html']]], ['Tra cứu tài liệu', [['Tất cả kiến thức','blog.html'],['Catalogue sản phẩm','documents/saleskit/01-Catalogue/REVOX-Catalogue-32-trang.pdf'],['Thư viện','thu-vien.html'],['Bộ sales kit REVOX','sales-kit.html']]]],
     'san-pham.html': [
       ['Sơn nội thất', [['Sơn nhựa nội thất ô tô','san-pham.html#tab-nhua'],['Sơn da nội thất ô tô','san-pham.html#tab-da'],['Sơn nỉ nội thất ô tô','san-pham.html#tab-ni']]],
       ['Sơn hiệu ứng & vật tư', [['Sơn bạc hiệu ứng Chrome','san-pham.html#son-chrome'],['Keo dán bọc nội thất','san-pham.html#keo-dan'],['Bả Matit tạo vân da','san-pham.html#matit'],['Sơn lót','san-pham.html#son-lot'],['Sơn phủ','san-pham.html#son-phu'],['Chất tạo cảm giác da','san-pham.html#cam-giac-da']]]
