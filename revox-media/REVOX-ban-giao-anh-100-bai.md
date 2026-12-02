@@ -45,14 +45,14 @@ Nội dung: Khi cần tư vấn, gửi REVOX ảnh bề mặt, tình trạng hi�
 Hình: Ba mẫu nhựa, da, nỉ đặt trên bàn trắng, mỗi mẫu có nhãn riêng. Dành phần dưới cho hai hotline và lời mời liên hệ.
 Trạng thái: hướng dẫn, chưa thiết kế.
 
-## Bài 002 — Sơn nhựa nội thất REVOX VPL: kiểm tra gì trước khi dùng?
+## Bài 002 — Sơn nhựa nội thất REVOX: kiểm tra gì trước khi dùng?
 
 1 ảnh. Đăng theo đúng thứ tự ảnh; không ghép cả album thành một file.
 
 Ảnh 1 | 1080 × 1080 px
-Chữ chính: SƠN NHỰA NỘI THẤT — REVOX VPL
+Chữ chính: SƠN NHỰA NỘI THẤT — REVOX 
 Nội dung: Phục hồi & đổi màu nhựa nội thất ô tô
-Hình: Lon VPL theo catalogue; nền trắng, chi tiết nhựa nội thất phía sau.
+Hình: Lon theo catalogue; nền trắng, chi tiết nhựa nội thất phía sau.
 File: assets/bai-002-01.png | Kích thước gốc: 1254 × 1254 px
 
 ## Bài 003 — Vật tư phục hồi ghế da ô tô: chọn theo tình trạng bề mặt
@@ -433,7 +433,7 @@ Trạng thái: hướng dẫn, chưa thiết kế.
 
 Ảnh 1 | 1080 × 1080 px
 Chữ chính: Sơn nhựa trắng REVOX RV-2201P: xác nhận đúng mã
-Nội dung: Sơn nhựa nội thất VPL màu trắng trong bảng giá REVOX hiện tại mang mã RV-2201P.
+Nội dung: Sơn nhựa nội thất màu trắng trong bảng giá REVOX hiện tại mang mã RV-2201P.
 Hình: Mẫu trắng thật cạnh ảnh sản phẩm chính thức và mã RV-2201P. Nền xám nhạt để thấy mép mẫu trắng; không lấy cân bằng trắng ảnh làm chuẩn màu tuyệt đối.
 Trạng thái: hướng dẫn, chưa thiết kế.
 
@@ -884,7 +884,7 @@ Hình: Ảnh tổng các bao bì catalogue của nhóm nhựa.
 File: assets/bai-050-01.png | Kích thước gốc: 1254 × 1254 px
 
 Ảnh 2 | 1080 × 1080 px
-Chữ chính: SƠN NHỰA — REVOX VPL
+Chữ chính: SƠN NHỰA — REVOX 
 Nội dung: Phục hồi & đổi màu nhựa nội thất
 Hình: Lon tròn 4 kg đúng catalogue.
 File: assets/bai-050-02.png | Kích thước gốc: 1254 × 1254 px
