@@ -2,3 +2,16 @@
 @media(max-width:980px){.dk-mobile-nav .dk-nav-group{display:grid;grid-template-columns:1fr 44px}.dk-mobile-nav .dk-submenu{position:static;grid-column:1/-1;width:100%;box-shadow:none;max-height:none}.dk-sticky-footer .dk-footer-main{grid-template-columns:repeat(2,minmax(0,1fr))!important}.dk-sticky-footer .dk-footer-brand{grid-column:1/-1}}
 .dk-desktop-nav .dk-sub-toggle{display:none}.dk-desktop-nav{gap:22px!important}
 @media(max-width:980px){.dk-mobile-nav .dk-nav-group{grid-template-columns:1fr 52px}.dk-mobile-nav .dk-sub-toggle{display:block;min-width:48px;min-height:48px;font:600 12px Inter,Arial,sans-serif}.dk-mobile-nav .dk-sub-toggle::after{content:"Mở"}.dk-mobile-nav .dk-sub-toggle[aria-expanded="true"]::after{content:"Đóng"}}
+@media(min-width:981px){
+  #dk-nav-link-blog:not([hidden]){
+    box-sizing:border-box;display:grid;grid-template-columns:1fr 1fr;
+    width:530px;right:-110px;left:auto;gap:15px 22px;max-height:calc(100dvh - 100px);
+    box-shadow:0 15px 36px #17202c21
+  }
+  #dk-nav-link-blog>div{margin:0;padding:0;border:0}
+  #dk-nav-link-blog>div:nth-child(n+3){border-top:1px solid #e1e4e6;padding-top:12px}
+  #dk-nav-link-blog a{padding:8px 10px}
+  #dk-nav-link-blog p{color:#ac1825;margin:5px 10px}
+}
+#dk-mobile-link-blog p{color:#ac1825}
+.dk-mobile-nav #dk-mobile-link-blog{box-sizing:border-box;padding:4px 8px 14px;border:0}
