@@ -17,7 +17,7 @@
   };
   const groups = {
     'blog.html': [
-      ['Khám phá', [['Tất cả kiến thức','blog.html'],['Nội thất ô tô 3D','bai-viet/mo-hinh-3d-noi-that-o-to.html'],['Bàn pha màu','pha-mau.html'],['Thư viện 200 sắc độ','thu-vien-pha-mau.html#thu-vien']]],
+      ['Khám phá', [['Tất cả kiến thức','blog.html'],['Phối màu 3D','phoi-mau-3d/'],['Bàn pha màu','pha-mau.html'],['Thư viện 200 sắc độ','thu-vien-pha-mau.html#thu-vien']]],
       ['Thực hành', [['Bài viết hướng dẫn','blog.html#huong-dan'],['Quy trình thi công','quy-trinh.html'],['Cẩm nang garage','cam-nang-garage.html'],['Video hướng dẫn','video.html']]],
       ['Tra cứu', [['Tài liệu và biểu mẫu','blog.html#tai-lieu'],['Thư viện hình ảnh','thu-vien.html'],['Danh mục sản phẩm','san-pham.html'],['Bộ sales kit REVOX','sales-kit.html']]],
       ['Ngành và doanh nghiệp', [['Tổng quan ngành','tong-quan-nganh.html'],['Hồ sơ năng lực','ho-so-nang-luc.html'],['Hồ sơ đầu tư và hợp tác','ho-so-dau-tu.html']]]

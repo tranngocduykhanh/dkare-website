@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bestune Xiaoma · Phối màu nội thất REVOX</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><img src="../assets/revox.png" alt="REVOX" width="128"><span class="divider"></span><a class="home-link" href="../index.html">← Chọn xe</a><button id="export" class="primary">Tải ảnh bản phối <span aria-hidden="true">↓</span></button></header>
+<main>
+<section class="workspace" aria-label="Không gian xem xe">
+<div class="intro"><div><h1>Bestune Xiaoma</h1><p>Thử màu trên mô hình 3D và 7 góc ảnh.</p></div><div class="tabs" role="group" aria-label="Chế độ xem"><button id="modephoto" class="active" aria-pressed="true">Ảnh thật · 7 góc</button><button id="mode3d" aria-pressed="false">Mô hình 3D</button></div></div>
+<div class="stage" id="stage"><div id="viewport" tabindex="0" role="img" aria-label="Mô hình nội thất 3D. Kéo để xoay, cuộn để thu phóng; dùng phím mũi tên để xoay."></div><div class="stage-top"><span class="model-tag">NỘI THẤT · MÔ HÌNH THAM KHẢO</span><button id="resetview" title="Đưa về góc nhìn ban đầu">Đặt lại góc nhìn</button></div><div id="loading">Đang dựng khoang xe…</div><div class="stage-bottom"><span>Kéo để xoay · Cuộn để thu phóng</span><button id="compare" aria-pressed="false">Xem màu ban đầu</button></div><div id="photo" hidden><img id="reference" loading="lazy" alt="Nội thất Bestune Xiaoma — góc nhìn tổng thể"><div class="photo-caption" id="photocaption"></div></div></div>
+<div id="cameraBar" class="camera-bar" role="group" aria-label="Góc nhìn"><button data-view="overview" class="active">Toàn khoang</button><button data-view="front">Táp-lô</button><button data-view="driver">Góc lái</button><button data-view="seats">Ghế trước</button><button data-view="top">Từ trên xuống</button></div>
+<div id="photoBar" class="photo-bar" hidden></div>
+<div class="workspace-footer"><p id="viewnote">Mô hình minh họa, chưa có số đo xác nhận từ hãng. Màu trên màn hình cần đối chiếu mẫu thật trước khi thi công.</p><button id="save">Lưu bản phối</button><button id="download">Tải cấu hình</button></div>
+</section>
+<aside>
+<div class="aside-heading"><h2>Bản phối của bạn</h2><span id="presetname">Kem & Cognac</span></div>
+<section class="presets"><h3>Chọn nhanh một phong cách</h3><div id="presets"></div></section>
+<section class="parts"><h3>Chỉnh màu từng phần</h3><p class="subtle">Chọn chi tiết trên xe hoặc trong danh sách.</p><div id="parts"></div></section>
+<section class="picker"><div class="picker-heading"><h3 id="partname">Táp-lô & khung nhựa</h3><label class="custom-color" title="Chọn màu tùy chỉnh"><input id="color" type="color" value="#3c3835" aria-label="Chọn màu tùy chỉnh">Tùy chỉnh</label></div><div id="swatches" class="swatches"></div><label class="hex">Mã màu <input id="hex" value="#3C3835" maxlength="7" spellcheck="false" aria-label="Mã màu HEX"><span id="hexerror" role="alert"></span></label></section>
+<div class="finish"><h3>Bề mặt mô phỏng</h3><div class="segmented"><button data-finish="matte" class="active" aria-pressed="true">Mờ</button><button data-finish="satin" aria-pressed="false">Bán mờ</button></div><p>Chỉ áp dụng cho mô hình 3D; ảnh thật giữ ánh sáng gốc.</p></div>
+<button id="reset" class="reset">Khôi phục bản phối ban đầu</button>
+</aside>
+</main><div id="toast" role="status" aria-live="polite"></div><script src="../assets/three.min.js"></script><script src="app.js"></script><script src="photo.js"></script></body></html>
